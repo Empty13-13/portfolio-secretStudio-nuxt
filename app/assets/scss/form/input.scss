@@ -1,0 +1,31 @@
+.inputBlock {
+  display: flex;
+  flex-direction: column;
+
+  &__block {
+    width: 100%;
+  }
+
+  &__input {
+    border-radius: 30px;
+    padding: 10px 12px;
+    width: 100%;
+  }
+
+  &__showPass {
+
+  }
+
+
+  &._error {
+    .inputBlock__input {
+      outline: solid red 2px;
+    }
+  }
+
+  &._access {
+    .inputBlock__input {
+      outline: solid green 2px;
+    }
+  }
+}

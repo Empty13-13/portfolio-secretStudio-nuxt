@@ -1,0 +1,82 @@
+@use "sass:math";
+@use "colors" as *;
+@use "breakPoints" as *;
+@use "base/mixins" as *;
+
+.titleH2 {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 23px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 22px;
+
+  &::before {
+    content: '';
+    background: $mainColor;
+    margin-right: 7px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+  }
+}
+
+.descriptionH2 {
+  font-weight: 600;
+  font-size: 104px;
+  line-height: 109px;
+
+  @media (max-width: $pc) {
+    font-size: 90px;
+    line-height: 1.05;
+  }
+  @media (max-width: $tablet) {
+    font-size: 70px;
+  }
+  @media (max-width: $mobile) {
+    font-size: 55px;
+  }
+  @media (max-width: $mobileSmall) {
+    font-size: 40px;
+  }
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 7px;
+  width: 100%;
+
+  &::after {
+    content: '';
+    flex: 1 1 auto;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.1);
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+  }
+
+  & > li {
+    display: flex;
+  }
+}
+
+.tag {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 21px;
+  color: rgba(255, 255, 255, 0.5);
+  padding: 4px 11px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+//========================================================================================================================================================
+* {
+  scrollbar-color: #4c4c4c $backgroundColor;
+  scrollbar-width: thin;
+}

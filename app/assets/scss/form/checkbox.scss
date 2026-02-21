@@ -1,0 +1,17 @@
+.checkbox {
+  display: flex;
+}
+
+.checkbox__input {
+  cursor: pointer;
+}
+
+.checkbox__label {
+  display: inline-flex;
+  flex: 1 1 auto;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+.checkbox__text {
+}
