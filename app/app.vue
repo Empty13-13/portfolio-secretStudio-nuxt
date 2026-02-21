@@ -7,6 +7,14 @@ useHead({
   },
   link: [{rel: "icon", type: "image/x-icon", href: "/favicon.ico"}],
 });
+
+const scrollStore = useScrollStore()
+
+onMounted(() => {
+  document.addEventListener("scroll", () => {
+    scrollStore.actualScrollY = window.scrollY
+  }, {passive: true})
+})
 </script>
 
 <template>
@@ -16,3 +24,7 @@ useHead({
     </NuxtLayout>
   </div>
 </template>
+
+<style lang="scss">
+@use "@/assets/scss/style.scss";
+</style>

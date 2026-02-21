@@ -16,10 +16,11 @@
     "@nuxt/hints": "1.0.0-alpha.7",
     "@nuxt/image": "2.0.0",
     "@nuxtjs/seo": "3.4.0",
-    "@nuxtjs/svg-sprite": "1.0.2",
     "@pinia/nuxt": "0.11.3",
     "@regle/nuxt": "1.19.7",
+    "@vueuse/nuxt": "14.2.1",
     "nuxt": "^4.3.1",
+    "nuxt-svgo": "4.2.6",
     "vue": "^3.5.28",
     "vue-router": "^4.6.4"
   },

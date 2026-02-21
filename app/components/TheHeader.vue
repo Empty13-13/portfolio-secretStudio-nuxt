@@ -1,8 +1,8 @@
-<script setup="">
-import {useScrollStore} from "~/stores/scroll.store.ts";
+<script setup="" lang="ts">
+import {useScrollStore} from "~/stores/scroll.store";
 import AppLink from "@/components/form/AppLink.vue";
 import {reactive} from "vue";
-import {useHeaderStore} from "~/stores/header.store.ts";
+import {useHeaderStore} from "~/stores/header.store";
 import LineArrow from "@/components/icons/lineArrow.vue";
 
 
@@ -10,9 +10,9 @@ const scrollStore = useScrollStore()
 const headerStore = useHeaderStore()
 
 const links = reactive([
-  {id:0, text:'Наши услуги', href:'#service', onlyHome:true},
-  {id:1, text:'Портфолио', href:'#portfolio', onlyHome:true},
-  {id:2, text:'Контакты', href:'#contacts'},
+  {id: 0, text: 'Наши услуги', href: '#service', onlyHome: true},
+  {id: 1, text: 'Портфолио', href: '#portfolio', onlyHome: true},
+  {id: 2, text: 'Контакты', href: '#contacts'},
 ])
 </script>
 
@@ -28,43 +28,51 @@ const links = reactive([
           SS
         </router-link>
         <router-link v-else class="header__logo _noHome" :to="{name:'index', hash:'#portfolio'}">
-          <LineArrow color="#FFFFFF80"
-                     :direction="2"
-                     :height="15"
-                     :scale="2"
-                     :width="18"
+          <LineArrow
+              color="#FFFFFF80"
+              :direction="2"
+              :height="15"
+              :scale="2"
+              :width="18"
           />
           Назад
         </router-link>
         <div class="header__progressBar progressBar">
           <div class="progressBar__body">
-            <span :style="`width:${scrollStore.getPercentScrollHeight()}%;`" />
+            <ClientOnly>
+              <span :style="`width:${scrollStore.getPercentScrollHeight()}%;`" />
+            </ClientOnly>
           </div>
         </div>
         <div
             class="header__menu menu"
             :class="{'_noHome':!headerStore.isHomeHeader()}"
         >
-          <button type="button"
-                  class="menu__icon icon-menu"
-                  :class="{'_open':headerStore.isMobileShowBody}"
-                  @click="headerStore.isMobileShowBody = !headerStore.isMobileShowBody;alert('lol')"
+          <button
+              type="button"
+              class="menu__icon icon-menu"
+              :class="{'_open':headerStore.isMobileShowBody}"
+              @click="headerStore.isMobileShowBody = !headerStore.isMobileShowBody"
           >
-            <span></span>
+            <span />
           </button>
-          <nav class="menu__body"
-               :class="{'_open':headerStore.isMobileShowBody}"
+          <nav
+              class="menu__body"
+              :class="{'_open':headerStore.isMobileShowBody}"
           >
-            <ul class="menu__list"
+            <ul
+                class="menu__list"
                 :class="{'_open':headerStore.isMobileShowBody}"
             >
-              <li class="menu__item"
+              <li
                   v-for="link in links"
                   :key="link.id"
+                  class="menu__item"
                   :class="{'_visible':headerStore.isHomeHeader()?true:!link.onlyHome}"
               >
-                <AppLink :href="link.href"
-                         class="menu__link">
+                <AppLink
+                    :href="link.href"
+                    class="menu__link">
                   {{ link.text }}
                 </AppLink>
               </li>

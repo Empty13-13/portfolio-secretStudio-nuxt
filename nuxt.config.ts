@@ -11,10 +11,14 @@ export default defineNuxtConfig({
     '@nuxt/image',
     '@pinia/nuxt',
     '@nuxtjs/seo',
-    '@nuxtjs/svg-sprite',
-    '@regle/nuxt'
+    '@regle/nuxt',
+    '@vueuse/nuxt',
+    'nuxt-svgo'
   ],
   fonts: {
     provider: 'google'
-  }
+  },
+  svgo: {
+    autoImportPath: './app/assets/svg/',
+  },
 })

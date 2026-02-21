@@ -43,7 +43,7 @@ function customCursorLeave() {
               <ul class="left-ourWork__tags tags">
                 <li
                     v-for="tag in work.tags"
-                    key="tag"
+                    :key="tag"
                 >
                   <a class="tag">
                     {{ tag }}
@@ -58,7 +58,7 @@ function customCursorLeave() {
               class="ourWork__rightRow"
           >
             <NuxtImg
-                :src="work.imgSrc[0]"
+                :src="work.imgSrc[0]+'.jpg'"
                 class="_img"
                 :only-min-version="true"
             />
@@ -66,7 +66,7 @@ function customCursorLeave() {
         </div>
       </div>
     </div>
-    <button class="cursor" ref="button">
+    <button ref="button" class="cursor">
       Посмотреть проект
       <span>
         <LineArrow />
@@ -141,7 +141,7 @@ function customCursorLeave() {
     height          : 227px;
     position        : relative;
 
-    &.img {
+    img {
       position   : absolute;
       width      : 100%;
       object-fit : contain;

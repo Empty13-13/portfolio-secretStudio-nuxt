@@ -2,7 +2,8 @@
 import AppTags from "@/components/AppTags.vue";
 import {useProjectStore} from "~/stores/project.store.ts";
 import {onMounted, onUnmounted} from "vue";
-import router from "@/router/index.js";
+
+const router = useRouter();
 
 
 const projects = useProjectStore()
