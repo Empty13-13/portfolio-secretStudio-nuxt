@@ -1,6 +1,6 @@
-<script setup="">
+<script setup="" lang="ts">
 import AppTags from "@/components/AppTags.vue";
-import {useProjectStore} from "~/stores/project.store.ts";
+import {useProjectStore} from "~/stores/project.store";
 import {onMounted, onUnmounted} from "vue";
 
 const router = useRouter();
@@ -9,9 +9,9 @@ const router = useRouter();
 const projects = useProjectStore()
 
 const props = defineProps({
-  actualIndex:{
-    type:Number,
-    required:true,
+  actualIndex: {
+    type: Number,
+    required: true,
   },
 })
 
@@ -31,18 +31,19 @@ onUnmounted(() => {
         <h2 class="projects__title">Другие проекты</h2>
         <div class="projects__content">
           <ul class="projects__list">
-            <li v-for="project in projects.randomList"
+            <li
+                v-for="project in projects.randomList"
                 :key="project.id"
                 class="projects__item"
             >
               <div class="projects__block block-projects" @click="router.push(project.projectLink)">
                 <div class="block-projects__body">
                   <div class="block-projects__tags">
-                    <AppTags :tags="project.tags"/>
+                    <AppTags :tags="project.tags" />
                   </div>
                   <div class="block-projects__line">
                     <h3 class="block-projects__title">{{ project.title }}</h3>
-                    <time :datetime="project.datetime" class="block-projects__year">
+                    <time :datetime="project.datetime.toDateString()" class="block-projects__year">
                       {{ project.datetime.getFullYear() }}
                     </time>
                   </div>
@@ -57,10 +58,10 @@ onUnmounted(() => {
 </template>
 
 <style lang="scss" scoped>
-@use '../../assets/scss/breakPoints' as *;
+@use "../../assets/scss/breakPoints" as *;
 
 .projects {
-  margin-bottom: 80px;
+  margin-bottom : 80px;
 
   &__container {
   }
@@ -69,39 +70,39 @@ onUnmounted(() => {
   }
 
   &__title {
-    font-weight: 600;
-    font-size: 48px;
-    line-height: 1;
-    letter-spacing: -1.92px;
-    margin-bottom: 48px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    font-weight     : 600;
+    font-size       : 48px;
+    line-height     : 1;
+    letter-spacing  : -1.92px;
+    margin-bottom   : 48px;
+    display         : flex;
+    justify-content : center;
+    align-items     : center;
 
     &::after {
-      content: '';
-      flex: 1 1 auto;
-      margin-left: 44px;
-      height: 1px;
-      background: #FFFFFF1A;
-      margin-top: 5px;
+      content     : "";
+      flex        : 1 1 auto;
+      margin-left : 44px;
+      height      : 1px;
+      background  : #FFFFFF1A;
+      margin-top  : 5px;
     }
 
-    @media (max-width: $pc) {
-      font-size: 42px;
+    @media (max-width : $pc) {
+      font-size : 42px;
     }
-    @media (max-width: $tablet) {
-      font-size: 36px;
+    @media (max-width : $tablet) {
+      font-size : 36px;
     }
-    @media (max-width: $mobile) {
-      font-size: 30px;
+    @media (max-width : $mobile) {
+      font-size : 30px;
 
       &::after {
-        margin-left: 20px;
+        margin-left : 20px;
       }
     }
-    @media (max-width: $mobileSmall) {
-      font-size: 24px;
+    @media (max-width : $mobileSmall) {
+      font-size : 24px;
     }
   }
 
@@ -109,99 +110,99 @@ onUnmounted(() => {
   }
 
   &__list {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: inherit;
-    align-items: inherit;
+    display         : flex;
+    flex-wrap       : wrap;
+    justify-content : inherit;
+    align-items     : inherit;
   }
 
   &__item {
-    flex: 0 1 50%;
-    cursor: pointer;
-    transition: background 0.15s ease-in-out;
-    background: #2E2E2E;
+    flex       : 0 1 50%;
+    cursor     : pointer;
+    transition : background 0.15s ease-in-out;
+    background : #2E2E2E;
 
     &:nth-child(1) {
-      background: #171717;
-      @media (any-hover: hover) {
+      background : #171717;
+      @media (any-hover : hover) {
         &:hover {
-          background: #1e1e1e;
+          background : #1E1E1E;
         }
       }
     }
 
     &:nth-child(2) {
-      background: #1F1F1F;
-      @media (any-hover: hover) {
+      background : #1F1F1F;
+      @media (any-hover : hover) {
         &:hover {
-          background: #292828;
+          background : #292828;
         }
       }
     }
 
     &:nth-child(3) {
-      background: #262626;
-      @media (any-hover: hover) {
+      background : #262626;
+      @media (any-hover : hover) {
         &:hover {
-          background: #2c2c2c;
+          background : #2C2C2C;
         }
       }
     }
 
     &:nth-child(4) {
-      background: #2E2E2E;
-      @media (any-hover: hover) {
+      background : #2E2E2E;
+      @media (any-hover : hover) {
         &:hover {
-          background: #333333;
+          background : #333333;
         }
       }
     }
 
-    @media (max-width: $tablet) {
-      flex: 1 1 auto;
+    @media (max-width : $tablet) {
+      flex : 1 1 auto;
     }
   }
 }
 
 .block-projects {
-  padding: 50px 96px;
-  height: 100%;
+  padding : 50px 96px;
+  height  : 100%;
 
   &__body {
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
+    height          : 100%;
+    display         : flex;
+    flex-direction  : column;
+    justify-content : space-between;
   }
 
   &__tags {
-    margin-bottom: 70px;
+    margin-bottom : 70px;
   }
 
   &__line {
-    display: flex;
-    gap: 30px;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: center;
+    display         : flex;
+    gap             : 30px;
+    flex-wrap       : wrap;
+    justify-content : space-between;
+    align-items     : center;
   }
 
   &__title {
-    font-weight: 600;
-    font-size: 32px;
-    line-height: 45px;
-    letter-spacing: -1.28px;
+    font-weight    : 600;
+    font-size      : 32px;
+    line-height    : 45px;
+    letter-spacing : -1.28px;
 
-    color: #FFFFFF;
-    opacity: 0.75;
+    color          : #FFFFFF;
+    opacity        : 0.75;
   }
 
   &__year {
-    font-weight: 400;
-    font-size: 32px;
-    line-height: 45px;
-    letter-spacing: -1.28px;
-    color: #FFFFFF80;
+    font-weight    : 400;
+    font-size      : 32px;
+    line-height    : 45px;
+    letter-spacing : -1.28px;
+    color          : #FFFFFF80;
   }
 }
 </style>

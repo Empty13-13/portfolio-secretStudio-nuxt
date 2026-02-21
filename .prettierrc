@@ -1,0 +1,11 @@
+{
+  "semi": true,
+  "printWidth": 120,
+  "tabWidth": 2,
+  "useTabs": false,
+  "bracketSpacing": false,
+  "trailingComma": "es5",
+  "vueIndentScriptAndStyle": true,
+  "plugins": ["prettier-plugin-brace-style"],
+  "braceStyle": "stroustrup"
+}

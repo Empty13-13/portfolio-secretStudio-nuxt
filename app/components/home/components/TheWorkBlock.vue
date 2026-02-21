@@ -1,16 +1,17 @@
-<script setup="">
+<script setup="" lang="ts">
 import {ref} from "vue";
 import LineArrow from "@/components/icons/lineArrow.vue";
+import type {ProjectType} from "~~/interfaces/project.interface";
 
 
-const work = defineModel({
+const work = defineModel<ProjectType>({
   required:true,
 })
 
 const body = ref()
 const button = ref()
 
-function customCursorMove(event) {
+function customCursorMove(event:MouseEvent) {
   button.value.style.left = event.clientX + 'px';
   button.value.style.top = event.clientY + 'px';
   button.value.style.display = 'flex'; // Показываем кнопку
@@ -37,7 +38,7 @@ function customCursorLeave() {
             <div class="left-ourWork__type _mobile">{{ work.type }}</div>
             <div class="left-ourWork__line">
               <h3 class="left-ourWork__title">{{ work.title }}</h3>
-              <time :datetime="work.datetime" class="left-ourWork__year">{{ work.datetime.getFullYear() }}</time>
+              <time :datetime="work.datetime.toDateString()" class="left-ourWork__year">{{ work.datetime.getFullYear() }}</time>
             </div>
             <div class="left-ourWork__line">
               <ul class="left-ourWork__tags tags">
@@ -61,6 +62,11 @@ function customCursorLeave() {
                 :src="work.imgSrc[0]+'.jpg'"
                 class="_img"
                 loading="lazy"
+                width="400"
+                height="227"
+                fit="cover"
+                format="webp"
+                :placeholder="[50, 25, 75, 5]"
             />
           </div>
         </div>
@@ -144,7 +150,7 @@ function customCursorLeave() {
     img {
       position   : absolute;
       width      : 100%;
-      object-fit : contain;
+      //object-fit : contain;
       height     : 100%;
     }
 
