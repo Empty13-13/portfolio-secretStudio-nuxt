@@ -1,8 +1,5 @@
 <script setup="">
 import AppLink from "@/components/form/AppLink.vue";
-
-
-
 </script>
 
 <template>
@@ -10,7 +7,7 @@ import AppLink from "@/components/form/AppLink.vue";
     <div class="welcome__container">
       <div class="welcome__body">
         <p class="welcome__whatWeDo">
-          Мы команда разработчиков!<br>Создаем веб сайты, веб приложения и телеграмм боты
+          Создание веб сайтов, веб приложений и телеграмм ботов
         </p>
         <div class="welcome__bottom bottom-welcome">
           <p class="bottom-welcome__whoWork">
@@ -32,7 +29,8 @@ import AppLink from "@/components/form/AppLink.vue";
   width      : 100vw;
   height     : 100vh;
   min-width  : 100vw;
-  min-height : 100vh;
+  max-height : 900px;
+  min-height : 700px;
 
   &__container {
     height : 100%;
@@ -53,6 +51,7 @@ import AppLink from "@/components/form/AppLink.vue";
     line-height : 57px;
     color       : $grayColor;
     text-wrap   : balance;
+    max-width   : 860px;
 
     @media (max-width : $pc) {
       font-size : 45px;

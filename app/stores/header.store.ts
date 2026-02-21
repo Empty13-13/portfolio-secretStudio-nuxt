@@ -6,8 +6,8 @@ export const useHeaderStore = defineStore('headerStore', () => {
   const isMobileShowBody = ref(false)
 
   function isHomeHeader() {
-    const router = useRoute()
-    return router.name === 'home'
+    const route = useRoute()
+    return route.name === 'index'
   }
 
   return {

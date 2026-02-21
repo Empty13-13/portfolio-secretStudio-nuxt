@@ -6,7 +6,7 @@
   <div>
     <TheHeader />
     <div>
-      <div class="app__container">
+      <div class="app-container">
         <slot />
       </div>
     </div>
