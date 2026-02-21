@@ -60,7 +60,7 @@ function customCursorLeave() {
             <NuxtImg
                 :src="work.imgSrc[0]+'.jpg'"
                 class="_img"
-                :only-min-version="true"
+                loading="lazy"
             />
           </div>
         </div>

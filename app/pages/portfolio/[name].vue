@@ -49,7 +49,7 @@ onUpdated(async () => {
               v-for="imgLink in getProject.imgSrc"
               :key="imgLink"
           >
-            <NuxtImg :src="imgLink+'.jpg'"
+            <NuxtImg :src="imgLink+'.jpg'" width="1500"
             />
           </li>
         </ul>
@@ -102,6 +102,14 @@ onUpdated(async () => {
     }
     @media (max-width : $mobileSmall) {
       gap : 50px;
+    }
+
+    li {
+      max-width : 100%;
+
+      img {
+        width : 100%;
+      }
     }
   }
 }

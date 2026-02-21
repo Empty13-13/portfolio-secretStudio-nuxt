@@ -69,6 +69,13 @@ defineProps({
 
   &__arrow {
     margin-right : 15px;
+    width : 24px;
+    height : 24px;
+    flex: 0 0 24px;
+
+    svg {
+      width : 100%;
+    }
   }
 
   &__mainText {
