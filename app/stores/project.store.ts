@@ -1,8 +1,10 @@
 import {ref} from "vue";
+import type {ProjectType} from "~~/interfaces/project.interface";
+import getRandomIntUtil from "~/utlis/getRandomInt.util";
 
 
 export const useProjectStore = defineStore('project', () => {
-  const list = ref([
+  const list = ref<ProjectType[]>([
     {
       id:1,
       title:"Demirs global",
@@ -160,9 +162,9 @@ export const useProjectStore = defineStore('project', () => {
       addInfo:`Поддержка проекта ведется уже больше года и постоянно дополняется`,
     },
   ])
-  const randomList = ref([])
+  const randomList = ref<ProjectType[]>([])
 
-  function setRandomProjects(actualIndex) {
+  function setRandomProjects(actualIndex:number) {
     if (!(list.value.length > 0)) {
       return
     }
@@ -172,20 +174,22 @@ export const useProjectStore = defineStore('project', () => {
                                   .reduce((acc, cur) => {
                                     acc.push({...cur});
                                     return acc;
-                                  }, [])
-    const resultArray = []
+                                  }, [] as ProjectType[])
+    const resultArray = <ProjectType[]>[]
     while (resultArray.length < num && unusedProjectsLocal.filter(item => !item.isUsed).length) {
       unusedProjectsLocal = unusedProjectsLocal.filter(item => !item.isUsed)
-      const index = Math.getRandomInt(0, unusedProjectsLocal.length - 1)
-      resultArray.push(unusedProjectsLocal[index])
-      unusedProjectsLocal[index].isUsed = true
+      const index = getRandomIntUtil(0, unusedProjectsLocal.length - 1)
+      if(unusedProjectsLocal[index]) {
+        resultArray.push(unusedProjectsLocal[index])
+        unusedProjectsLocal[index].isUsed = true
+      }
     }
     randomList.value = resultArray
   }
 
 
   //========================================================================================================================================================
-  function _getImagesLinks(link, count) {
+  function _getImagesLinks(link:string, count:number) {
     const resultArray = []
     let index = 1;
     while (index <= count) {
