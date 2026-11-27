@@ -7,8 +7,8 @@
 <template>
   <main>
     <TheWelcome />
-    <TheOurService />
     <TheOurWorks />
+    <TheOurService />
     <AppContacts />
   </main>
 </template>

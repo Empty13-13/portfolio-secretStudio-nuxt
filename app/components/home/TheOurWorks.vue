@@ -30,7 +30,7 @@
   <section id="portfolio" class="ourWorks">
     <div class="ourWorks__container">
       <div class="ourWorks__body">
-        <h2 class="ourWorks__title titleH2">Портфолио</h2>
+        <h2 class="ourWorks__title titleH2">01 / НАШИ РАБОТЫ</h2>
         <div class="ourWorks__description description-ourWorks descriptionH2">
           <p class="description-ourWorks__text">Наши работы</p>
         </div>

@@ -4,22 +4,23 @@
 @use "base/mixins" as *;
 
 .titleH2 {
-  font-weight: 500;
-  font-size: 18px;
-  line-height: 23px;
+  font-family: "JetBrains Mono", Inter, sans-serif;
+  font-size: 17px;
+  line-height: 24px;
   display: flex;
   align-items: center;
   margin-bottom: 22px;
+  color: $whiteGrayColor;
 
-  &::before {
-    content: '';
-    background: $mainColor;
-    margin-right: 7px;
-    width: 10px;
-    height: 10px;
-    border-radius: 50%;
-    display: inline-block;
-  }
+  //&::before {
+  //  content: '';
+  //  background: $mainColor;
+  //  margin-right: 7px;
+  //  width: 10px;
+  //  height: 10px;
+  //  border-radius: 50%;
+  //  display: inline-block;
+  //}
 }
 
 .descriptionH2 {
