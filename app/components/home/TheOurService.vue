@@ -3,36 +3,47 @@
 
   type textType = {
     title: string;
+    miniDescribe: string;
     description: string;
-    price: string;
+    tags: string;
   };
 
   const texts = new Set<textType>();
   texts.add({
     title: "Одностраничный сайт",
-    description: "Позвольте вашему бизнесу презентовать продукт или услугу",
-    price: "От 15 000₽",
+    miniDescribe: "Запустить продукт или предложение",
+    description: "Лендинг с ясной структурой: от первого знакомства до заявки. Один продукт — один точный фокус.",
+    tags: "Структура / Дизайн / Разработка",
   });
   texts.add({
     title: "Многостраничный сайт",
-    description:
-      "Позвольте вашим клиентам легко находить нужную информацию и взаимодействовать с вашим брендом на каждом этапе!",
-    price: "От 40 000₽",
+    miniDescribe: "Рассказать о бизнесе подробнее",
+    description: "Продуманная навигация, услуги и контент. Чтобы посетитель быстро находил нужное.",
+    tags: "Архитектура / UX/UI / Разработка",
   });
   texts.add({
     title: "Корпоративный сайт",
-    description: "Дайте вашему бизнесу официальный сайт компании, с возможность выделиться в цифровом мире!",
-    price: "От 80 000₽",
+    miniDescribe: "Выстроить доверие к компании",
+    description:
+      "Единый образ бренда, команда, экспертиза и кейсы. Всё, что помогает принять решение о сотрудничестве.",
+    tags: "Бренд / Контент / Разработка",
   });
   texts.add({
     title: "Веб-приложение",
-    description: "Позвольте вашему бизнесу расти, создавая интерактивные сервисы со сложной логикой",
-    price: "От 100 000₽",
+    miniDescribe: "Превратить идею в цифровой продукт",
+    description: "Интерфейсы и логика для сервисов. От пользовательского сценария до реализации.",
+    tags: "UX/UI / Frontend / Backend",
   });
   texts.add({
-    title: "Telegram бот",
-    description: "Дайте вашему бизнесу возможность автоматизировать общение, рассылки, платежи и многое другое",
-    price: "От 10 000₽",
+    title: "Telegram-боты",
+    miniDescribe: "Упростить повторяющиеся задачи",
+    description: "Боты для заявок, общения и автоматизации. Нужный сценарий — в привычном мессенджере.",
+    tags: "Сценарии / Интеграции / Разработка",
+  });
+
+  const numFormatter = new Intl.NumberFormat("ru", {
+    minimumIntegerDigits: 2,
+    useGrouping: false,
   });
 </script>
 
@@ -40,17 +51,29 @@
   <section id="service" class="ourService">
     <div class="ourService__container">
       <div class="ourService__body">
-        <h2 class="ourService__title titleH2">Наши услуги</h2>
+        <h2 class="ourService__title titleH2">02 / ЧТО МЫ ДЕЛАЕМ</h2>
         <div class="ourService__description description-ourService descriptionH2">
-          <p class="description-ourService__text">Что мы делаем</p>
-          <AppLink :is-arrow="true" class="description-ourService__link" href="#portfolio">Портфолио</AppLink>
+          <p class="description-ourService__text">
+            Не просто сайт.<br />
+            Решение вашей задачи.
+          </p>
         </div>
+        <p class="description-ourService__describe describeH2">
+          Подбираем формат под продукт, аудиторию и сценарий - а не наоборот.
+        </p>
         <div class="ourService__content">
-          <div v-for="item in texts" :key="item.title" class="ourService__block block-ourService">
+          <div v-for="(item, index) in texts" :key="item.title" class="ourService__block block-ourService">
             <div class="block-ourService__body">
-              <h3 class="block-ourService__title">{{ item.title }}</h3>
-              <p class="block-ourService__description">{{ item.description }}</p>
-              <p class="block-ourService__text">{{ item.price }}</p>
+              <span class="block-ourService__num">{{ numFormatter.format(index + 1) }}</span>
+              <div class="block-ourService__column">
+                <h3 class="block-ourService__title">{{ item.title }}</h3>
+                <h3 class="block-ourService__miniDesc">{{ item.miniDescribe }}</h3>
+              </div>
+              <div class="block-ourService__column">
+                <p class="block-ourService__description">{{ item.description }}</p>
+                <p class="block-ourService__tags">{{ item.tags }}</p>
+              </div>
+              <AppLink :is-arrow="true" href="#portfolio" style="min-height: 28px" />
             </div>
           </div>
         </div>
@@ -115,9 +138,9 @@
     &__body {
       padding: 80px 0;
       display: grid;
-      grid-template-columns: 2.2fr 0.8fr 1fr;
+      grid-template-columns: 70px 1fr 1fr 40px;
       justify-content: space-between;
-      align-items: center;
+      align-items: flex-start;
       gap: 20px;
 
       @media (max-width: $pc) {
@@ -132,37 +155,82 @@
       @media (max-width: $mobile) {
         gap: 18px;
       }
-      @media (max-width: $mobileSmall) {
-      }
+    }
+
+    &__column {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    &__num {
+      font-family: "JetBrains Mono", serif;
+      font-style: normal;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 22px;
+      color: #81817e;
     }
 
     &__title {
+      font-style: normal;
       font-weight: 500;
-      font-size: 48px;
-      line-height: 70px;
+      font-size: 35px;
+      line-height: 1.1;
+      color: #f5f3ef;
 
       @media (max-width: $pc) {
-        font-size: 42px;
+        font-size: 32px;
         line-height: 1;
-        margin-bottom: 20px;
       }
       @media (max-width: $tablet) {
-        font-size: 36px;
+        font-size: 29px;
       }
       @media (max-width: $mobile) {
-        font-size: 30px;
+        font-size: 26px;
       }
       @media (max-width: $mobileSmall) {
         font-size: 24px;
       }
     }
 
+    &__miniDesc {
+      font-style: normal;
+      font-weight: 400;
+      font-size: 19px;
+      line-height: 1.5;
+      color: #a4a4a1;
+
+      @media (max-width: $pc) {
+        font-size: 18px;
+      }
+      @media (max-width: $tablet) {
+        font-size: 17px;
+      }
+      @media (max-width: $mobile) {
+        font-size: 16px;
+      }
+      @media (max-width: $mobileSmall) {
+        font-size: 15px;
+      }
+    }
+
     &__description {
-      color: #ababab;
+      font-size: 22px;
+      line-height: 1.3;
+      color: #a4a4a1;
+      //padding-right: 10px;
+      text-wrap: balance;
 
       @media (max-width: $mobile) {
         max-width: 230px;
       }
+    }
+
+    &__tags {
+      font-size: 14px;
+      line-height: 1.36;
+      color: #81817e;
     }
 
     &__text {
