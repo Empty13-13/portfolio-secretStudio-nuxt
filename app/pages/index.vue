@@ -2,6 +2,7 @@
   import TheOurService from "~/components/home/TheOurService.vue";
   import TheOurWorks from "~/components/home/TheOurWorks.vue";
   import TheWelcome from "~/components/home/TheWelcome.vue";
+  import TheProcess from "~/components/home/TheProcess.vue";
 </script>
 
 <template>
@@ -9,6 +10,7 @@
     <TheWelcome />
     <TheOurWorks />
     <TheOurService />
+    <TheProcess />
     <AppContacts />
   </main>
 </template>

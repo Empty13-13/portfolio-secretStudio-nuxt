@@ -27,6 +27,7 @@
   },
   "devDependencies": {
     "@nuxt/devtools": "^4.2.2",
+    "@types/node": "^26.6.11",
     "@vitejs/devtools-vite": "^0.8.3",
     "nuxtseo-devtools-host": "^1.0.3",
     "prettier": "3.10.1",

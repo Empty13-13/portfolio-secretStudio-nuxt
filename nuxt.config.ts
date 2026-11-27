@@ -1,4 +1,6 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
+import {fileURLToPath} from "node:url";
+
 export default defineNuxtConfig({
   compatibilityDate: "2026-11-27",
   devtools: {enabled: true},
@@ -38,12 +40,9 @@ export default defineNuxtConfig({
   svgo: {
     autoImportPath: "./app/assets/svg/",
   },
-  // routeRules: {
-  //   "/": {
-  //     prerender: true,
-  //   },
-  //   "/portfolio/**": {
-  //     prerender: true,
-  //   },
-  // },
+
+  // prettier-ignore
+  alias: {
+    '@scss': fileURLToPath(new URL('./app/assets/scss', import.meta.url)),
+  },
 });
