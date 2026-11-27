@@ -2,6 +2,23 @@
 export default defineNuxtConfig({
   compatibilityDate: "2025-07-15",
   devtools: {enabled: true},
+  ssr: true,
+  site: {
+    url: "https://example.com",
+    name: "Jazz code",
+  },
+
+  nitro: {
+    preset: "static",
+
+    prerender: {
+      crawlLinks: true,
+      failOnError: true,
+    },
+  },
+  ogImage: {
+    enabled: false,
+  },
 
   modules: [
     "@nuxt/a11y",
