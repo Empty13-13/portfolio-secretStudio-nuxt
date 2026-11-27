@@ -1,5 +1,6 @@
 <script setup="" lang="ts">
   import AppLink from "@/components/form/AppLink.vue";
+  import numFormatter from "~/utlis/numFormatter.ts";
 
   type textType = {
     title: string;
@@ -40,11 +41,6 @@
     description: "Боты для заявок, общения и автоматизации. Нужный сценарий — в привычном мессенджере.",
     tags: "Сценарии / Интеграции / Разработка",
   });
-
-  const numFormatter = new Intl.NumberFormat("ru", {
-    minimumIntegerDigits: 2,
-    useGrouping: false,
-  });
 </script>
 
 <template>
@@ -64,7 +60,7 @@
         <div class="ourService__content">
           <div v-for="(item, index) in texts" :key="item.title" class="ourService__block block-ourService">
             <div class="block-ourService__body">
-              <span class="block-ourService__num">{{ numFormatter.format(index + 1) }}</span>
+              <span class="block-ourService__num">{{ numFormatter(index + 1) }}</span>
               <div class="block-ourService__column">
                 <h3 class="block-ourService__title">{{ item.title }}</h3>
                 <h3 class="block-ourService__miniDesc">{{ item.miniDescribe }}</h3>
