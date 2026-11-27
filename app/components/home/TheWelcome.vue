@@ -6,7 +6,7 @@
   <section id="welcome" class="welcome">
     <div class="welcome__container">
       <div class="welcome__body">
-        <p class="welcome__whatWeDo">Создание веб сайтов, веб приложений и телеграмм ботов</p>
+        <h1 class="welcome__whatWeDo">Создание веб сайтов, веб приложений и телеграмм ботов</h1>
         <div class="welcome__bottom bottom-welcome">
           <p class="bottom-welcome__whoWork">
             Website Designer<br />

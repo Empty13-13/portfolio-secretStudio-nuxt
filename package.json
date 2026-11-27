@@ -31,6 +31,7 @@
     "nuxtseo-devtools-host": "^1.0.3",
     "prettier": "3.10.1",
     "prettier-plugin-brace-style": "0.10.4",
-    "sass-embedded": "^1.108.2"
+    "sass-embedded": "^1.108.2",
+    "vite-plugin-inspect": "^12.1.0"
   }
 }

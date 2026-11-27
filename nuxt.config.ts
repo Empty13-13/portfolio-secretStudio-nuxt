@@ -1,8 +1,8 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
-  compatibilityDate: "2025-07-15",
+  compatibilityDate: "2026-11-27",
   devtools: {enabled: true},
-  ssr: true,
+  ssr: false,
   site: {
     url: "https://example.com",
     name: "Jazz code",
@@ -38,12 +38,12 @@ export default defineNuxtConfig({
   svgo: {
     autoImportPath: "./app/assets/svg/",
   },
-  routeRules: {
-    "/": {
-      prerender: true,
-    },
-    "/portfolio/**": {
-      prerender: true,
-    },
-  },
+  // routeRules: {
+  //   "/": {
+  //     prerender: true,
+  //   },
+  //   "/portfolio/**": {
+  //     prerender: true,
+  //   },
+  // },
 });
