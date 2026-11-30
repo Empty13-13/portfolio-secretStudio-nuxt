@@ -60,6 +60,7 @@
     grid-template-columns: 1fr 1fr 1fr 1fr;
     gap: 35px;
     margin-top: 80px;
+    padding-bottom: 180px;
 
     @media (max-width: $pc) {
       gap: 25px;
