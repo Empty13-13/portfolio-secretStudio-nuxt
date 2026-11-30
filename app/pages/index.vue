@@ -3,6 +3,7 @@
   import TheOurWorks from "~/components/home/TheOurWorks.vue";
   import TheWelcome from "~/components/home/TheWelcome.vue";
   import TheProcess from "~/components/home/TheProcess.vue";
+  import TheReviews from "~/components/home/TheReviews.vue";
 </script>
 
 <template>
@@ -11,7 +12,8 @@
     <TheOurWorks />
     <TheOurService />
     <TheProcess />
-    <AppContacts />
+    <TheReviews />
+    <AppContacts :is-home="true" />
   </main>
 </template>
 
