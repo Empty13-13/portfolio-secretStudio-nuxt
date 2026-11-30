@@ -69,7 +69,7 @@
                 <p class="block-ourService__description">{{ item.description }}</p>
                 <p class="block-ourService__tags">{{ item.tags }}</p>
               </div>
-              <AppLink :is-arrow="true" href="#portfolio" style="min-height: 28px" />
+              <AppLink :is-arrow="true" href="#contacts" style="min-height: 28px" />
             </div>
           </div>
         </div>

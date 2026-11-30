@@ -30,14 +30,13 @@
           </div>
         </div>
         <div :class="{_cover: work.projectLink === 'bunker-online'}" class="ourWork__rightRow">
-          <NuxtImg
+          <NuxtPicture
             :src="work.imgSrc[0] + '.jpg'"
             class="_img"
             loading="lazy"
             width="400"
             height="227"
             fit="cover"
-            format="webp"
             :placeholder="[50, 25, 75, 5]"
           />
         </div>

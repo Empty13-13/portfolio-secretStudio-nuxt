@@ -21,6 +21,17 @@ export default defineNuxtConfig({
   ogImage: {
     enabled: false,
   },
+  image: {
+    format: ["avif", "webp"],
+    screens: {
+      sm: 479,
+      md: 767,
+      lg: 991,
+      xl: 1280,
+      xxl: 1620,
+    },
+    quality: 100,
+  },
 
   modules: [
     "@nuxt/a11y",

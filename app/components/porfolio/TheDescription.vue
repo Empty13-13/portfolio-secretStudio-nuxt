@@ -26,10 +26,10 @@
             <p class="description__description" v-text="project.description" />
           </div>
           <div class="description__column">
-            <div class="description__block block-description">
+            <div v-if="project.globalLink" class="description__block block-description">
               <h3 class="block-description__title">url</h3>
               <a :href="project.globalLink" class="block-description__text" target="_blank">
-                {{ project.globalLinkTitle }}
+                {{ project.globalLink }}
               </a>
             </div>
             <div class="description__block block-description">
@@ -44,7 +44,7 @@
                 {{ project.datetime.getFullYear() }}
               </time>
             </div>
-            <div class="description__block block-description">
+            <div v-if="project.addInfo" class="description__block block-description">
               <h3 class="block-description__title">Что-то еще</h3>
               <p class="block-description__text">
                 {{ project.addInfo }}

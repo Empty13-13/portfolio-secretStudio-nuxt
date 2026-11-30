@@ -57,8 +57,6 @@
   @use "@scss/breakPoints" as *;
 
   .reviews {
-    margin-bottom: 180px;
-
     &__container {
     }
     &__body {

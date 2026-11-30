@@ -4,6 +4,7 @@
   import TheOtherProjects from "@/components/porfolio/TheOtherProjects.vue";
   import {computed, nextTick, onBeforeMount, onMounted, onUpdated, ref} from "vue";
   import AppContacts from "@/components/AppContacts.vue";
+  import type {ProjectType} from "~~/interfaces/project.interface.ts";
 
   const route = useRoute();
   const router = useRouter();
@@ -11,7 +12,7 @@
   const projectStore = useProjectStore();
 
   const index = ref(-1);
-  const getProject = computed(
+  const getProject = computed<ProjectType>(
     () =>
       projectStore.list[index.value] || {
         id: -1,

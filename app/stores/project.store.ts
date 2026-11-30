@@ -41,14 +41,12 @@ export const useProjectStore = defineStore("project", () => {
       description: `Разработан концептуальный и визуально эффектный лендинг для SOLBREAKFAST — инновационного NFT-проекта, объединяющего цифровое искусство и блокчейн-технологии.
 
 Сайт отражает уникальную философию проекта, подчеркивая его исключительность в пространстве цифровых коллекций. Современный дизайн с динамичными элементами передает дух креатива и технологичности, характерный для Web3-сообщества.`,
-      datetime: new Date("2023-01-01"),
-      tags: ["HTML/CSS/JS", "Web-design(Figma)", "Адаптивный подход"],
+      datetime: new Date("2024-01-01"),
+      tags: ["HTML/CSS/JS", "Горизонтальная прокрутка", "Адаптивный подход"],
       imgSrc: _getImagesLinks("solbreakfast", 5),
-      type: "Веб-сайт(Landing-page)",
+      type: "Горизонтальный Landing-page",
       projectLink: "solbreakfast",
-      globalLink: "#",
       globalLinkTitle: "solbreakfast.com",
-      addInfo: `Ещё какая-то дополнительная информация`,
     },
     {
       id: 4,
@@ -191,7 +189,7 @@ export const useProjectStore = defineStore("project", () => {
     const resultArray = [];
     let index = 1;
     while (index <= count) {
-      resultArray.push(`/img/${link}/${index}`);
+      resultArray.push(`/img/portfolio/${link}/${index}`);
       index++;
     }
     return resultArray;

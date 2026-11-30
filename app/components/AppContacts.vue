@@ -52,6 +52,7 @@
   @use "../assets/scss/breakPoints" as *;
 
   .contacts {
+    padding-top: 100px;
     padding-bottom: 100px;
 
     &__container {
