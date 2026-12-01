@@ -28,9 +28,8 @@ export default defineNuxtConfig({
       md: 767,
       lg: 991,
       xl: 1280,
-      xxl: 1620,
+      xxl: 1460,
     },
-    quality: 100,
   },
 
   modules: [

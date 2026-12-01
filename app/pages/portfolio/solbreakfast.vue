@@ -3,6 +3,7 @@
   import TheInfoBlock from "~/components/porfolio/TheInfoBlock.vue";
   import AppInnerImage from "~/components/AppInnerImage.vue";
   import TheOtherProjects from "~/components/porfolio/TheOtherProjects.vue";
+  import type {ProjectType} from "~~/interfaces/project.interface.ts";
 
   const projectStore = useProjectStore();
 
@@ -10,7 +11,7 @@
     layout: false,
   });
 
-  const project = projectStore.list[2];
+  const project = projectStore.list[2] as ProjectType;
 </script>
 
 <template>
@@ -27,6 +28,8 @@
         img-src="/img/portfolio/solbreakfast/in/1.png"
         width="100%"
         height="733"
+        :preload="true"
+        loading="eager"
         class="portfolio__mainImg"
       />
 

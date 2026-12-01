@@ -10,6 +10,8 @@
       img1?: string;
       img2?: string;
       img3?: string;
+      preload?: boolean;
+      loading?: "lazy" | "eager";
     }>(),
     {
       fit: "cover",
@@ -21,6 +23,8 @@
       img2: undefined,
       img3: undefined,
       imgSrc: undefined,
+      preload: false,
+      loading: undefined,
     }
   );
 </script>
@@ -32,8 +36,6 @@
       class="wrapperImg"
       :src="imgSrcWrapper"
       fit="cover"
-      loading="lazy"
-      :placeholder="20"
       width="100%"
       height="100%"
       :modifiers="{blur: 4, quality: 20}"
@@ -42,17 +44,18 @@
       v-if="!isMobile"
       class="mainImg"
       :src="imgSrc"
-      loading="lazy"
+      :loading="loading"
       :fit="fit"
       :placeholder="20"
       :width="width"
       :height="height"
+      :preload="preload"
     />
     <div v-else-if="img1 && img2 && img3" class="innerImage__mobile">
       <NuxtPicture
         class="mobileImg"
         :src="img1"
-        loading="lazy"
+        :loading="loading"
         :fit="fit"
         :placeholder="20"
         :width="width"
@@ -61,7 +64,7 @@
       <NuxtPicture
         class="mobileImg"
         :src="img2"
-        loading="lazy"
+        :loading="loading"
         :fit="fit"
         :placeholder="20"
         :width="width"
@@ -70,7 +73,7 @@
       <NuxtPicture
         class="mobileImg"
         :src="img3"
-        loading="lazy"
+        :loading="loading"
         :fit="fit"
         :placeholder="20"
         :width="width"
