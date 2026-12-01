@@ -97,8 +97,9 @@
       position: relative;
       z-index: 2;
       display: flex;
+      flex-wrap: wrap;
       gap: 20px;
-      justify-content: space-between;
+      justify-content: space-evenly;
       width: 100%;
     }
 

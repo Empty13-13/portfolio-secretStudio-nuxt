@@ -24,6 +24,10 @@
       flex-direction: column;
       gap: 30px;
       padding: 50px 0;
+
+      .block-portfolio__body {
+        padding: 0;
+      }
     }
   }
 </style>

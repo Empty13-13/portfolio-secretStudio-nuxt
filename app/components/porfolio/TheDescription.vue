@@ -87,6 +87,7 @@
         padding-top: 152px;
       }
       @media (max-width: $mobile) {
+        min-height: auto;
         padding-top: 143px;
       }
       @media (max-width: $mobileSmall) {

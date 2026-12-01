@@ -1,0 +1,112 @@
+@use "../breakPoints" as *;
+
+.portfolio {
+  &__body {
+    display        : flex;
+    flex-direction : column;
+    gap            : 120px;
+    
+    @media (max-width : $tablet) {
+      gap : 1000px;
+    }
+    @media (max-width : $mobile) {
+      gap : 80px;
+    }
+    @media (max-width : $mobileSmall) {
+      gap : 20px;
+    }
+  }
+  
+  &__wrapper {
+    top : -100%;
+  }
+  
+  &__mainImg {
+  }
+  
+  &__title {
+  }
+  
+  &__row {
+    display               : grid;
+    grid-template-columns : repeat(auto-fit, minmax(300px, 1fr));
+    justify-content       : space-between;
+    gap                   : 90px;
+    
+    @media (max-width : $pc) {
+      gap : 90px;
+    }
+    @media (max-width : $tablet) {
+      flex-wrap : wrap;
+      gap       : 70px;
+    }
+    @media (max-width : $mobile) {
+      gap : 40px;
+    }
+    @media (max-width : $mobileSmall) {
+      gap : 20px;
+    }
+    
+    &.wrap {
+      flex-wrap : wrap;
+    }
+    
+    &.rowRight {
+      grid-template-columns : 1fr 1.5fr;
+      @media (max-width : $tablet) {
+        grid-template-columns : 1fr;
+      }
+    }
+    
+    &.rowLeft {
+      grid-template-columns : 1.5fr 1fr;
+      @media (max-width : $tablet) {
+        grid-template-columns : 1fr;
+      }
+    }
+  }
+  
+  &__column {
+    display        : flex;
+    flex-direction : column;
+    gap            : 50px;
+  }
+  
+  &__description {
+    font-size   : 24px;
+    line-height : 1.42;
+    color       : rgba(255, 255, 255, 0.5);
+    
+    @media (max-width : $pc) {
+      font-size : 23px;
+    }
+    @media (max-width : $tablet) {
+      font-size : 22px;
+    }
+    @media (max-width : $mobile) {
+      font-size : 21px;
+    }
+    @media (max-width : $mobileSmall) {
+      font-size : 20px;
+    }
+  }
+  
+  &__description2 {
+    font-size   : 22px;
+    line-height : 1.42;
+    color       : rgba(255, 255, 255, 0.5);
+  }
+  
+  &__miniBlock {
+    margin-top     : 60px;
+    display        : flex;
+    flex-direction : column;
+    gap            : 15px;
+  }
+  
+  &__title2 {
+    font-weight : 600;
+    font-size   : 26px;
+    line-height : 1.385;
+  }
+}
