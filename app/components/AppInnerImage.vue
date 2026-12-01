@@ -84,6 +84,8 @@
 </template>
 
 <style scoped lang="scss">
+  @use "@scss/breakPoints" as *;
+
   .innerImage {
     background-color: #1c1c1c;
     display: flex;
@@ -92,6 +94,19 @@
     padding: 65px;
     position: relative;
     overflow: hidden;
+
+    @media (max-width: $pc) {
+      padding: 55px;
+    }
+    @media (max-width: $tablet) {
+      padding: 40px;
+    }
+    @media (max-width: $mobile) {
+      padding: 30px;
+    }
+    @media (max-width: $mobileSmall) {
+      padding: 20px;
+    }
 
     &__mobile {
       position: relative;
@@ -120,6 +135,16 @@
           scale: 1.1;
         }
       }
+
+      @media (max-width: $tablet) {
+        filter: drop-shadow(4px 4px 18px #000000);
+      }
+      @media (max-width: $mobile) {
+        filter: drop-shadow(4px 4px 12px #000000);
+      }
+      @media (max-width: $mobileSmall) {
+        filter: drop-shadow(4px 4px 8px #000000);
+      }
     }
   }
 
@@ -127,7 +152,7 @@
     display: block;
     width: 100%;
     height: auto !important;
-    aspect-ratio: 1339 / 733;
+    //aspect-ratio: 1339 / 733;
   }
 
   .wrapperImg {
