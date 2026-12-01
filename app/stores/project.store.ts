@@ -16,8 +16,7 @@ export const useProjectStore = defineStore("project", () => {
       imgSrc: _getImagesLinks("demirs", 5),
       type: "Веб-сайт(Landing-page)",
       projectLink: "demirs",
-      globalLink: "#",
-      addInfo: `Ещё какая-то дополнительная информация`,
+      // addInfo: `Ещё какая-то дополнительная информация`,
     },
     {
       id: 2,
