@@ -26,6 +26,7 @@
     <div class="portfolio__body">
       <AppInnerImage
         img-src="/img/portfolio/demirs/in/1.png"
+        img-src-wrapper="/img/portfolio/demirs/in/lineWrapper.png"
         width="100%"
         :preload="true"
         loading="eager"
@@ -104,7 +105,7 @@
           </div>
           <AppInnerImage
             img-src="/img/portfolio/demirs/in/2.png"
-            img-src-wrapper="/img/portfolio/solbreakfast/in/2wrapper.png"
+            img-src-wrapper="/img/portfolio/demirs/in/2wrapper.png"
             style="margin-top: 40px; margin-bottom: 120px"
           />
 
@@ -116,7 +117,11 @@
             </p>
           </div>
           <p class="numeric">ПРИМЕНЕНИЕ / СОЦИАЛЬНЫЙ ПРОФИЛЬ</p>
-          <AppInnerImage img-src="/img/portfolio/demirs/in/3.png" style="margin-top: 40px; margin-bottom: 120px" />
+          <AppInnerImage
+            img-src="/img/portfolio/demirs/in/3.png"
+            style="margin-top: 40px; margin-bottom: 120px"
+            img-src-wrapper="/img/portfolio/demirs/in/lineWrapper.png"
+          />
 
           <div class="portfolio__row rowRight">
             <div class="portfolio__title titlePortfolio">Детали, которые хочется рассматривать</div>
@@ -128,7 +133,7 @@
           <p class="numeric">EASTER EGGS / КОНТЕКСТ СООБЩЕСТВА</p>
           <AppInnerImage
             img-src="/img/portfolio/demirs/in/4.png"
-            img-src-wrapper="/img/portfolio/solbreakfast/in/4wrapper.png"
+            img-src-wrapper="/img/portfolio/demirs/in/4wrapper.png"
             style="margin-top: 40px; margin-bottom: 120px"
           />
         </template>
@@ -148,11 +153,11 @@
             </div>
           </div>
           <AppInnerImage
-            img1="/img/portfolio/solbreakfast/in/6.png"
-            img2="/img/portfolio/solbreakfast/in/6.png"
-            img3="/img/portfolio/solbreakfast/in/6.png"
+            img1="/img/portfolio/demirs/in/5.png"
+            img2="/img/portfolio/demirs/in/6.png"
+            img3="/img/portfolio/demirs/in/7.png"
             :is-mobile="true"
-            img-src-wrapper="/img/portfolio/solbreakfast/in/adaptWrapper.png"
+            img-src-wrapper="/img/portfolio/demirs/in/lineWrapper.png"
             style="margin-top: 40px; margin-bottom: 120px"
           />
         </template>
