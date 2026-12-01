@@ -151,9 +151,9 @@
             </div>
           </div>
           <AppInnerImage
-            img1="/img/portfolio/solbreakfast/in/6.png"
+            img1="/img/portfolio/solbreakfast/in/5.png"
             img2="/img/portfolio/solbreakfast/in/6.png"
-            img3="/img/portfolio/solbreakfast/in/6.png"
+            img3="/img/portfolio/solbreakfast/in/7.png"
             :is-mobile="true"
             img-src-wrapper="/img/portfolio/solbreakfast/in/adaptWrapper.png"
             style="margin-top: 40px; margin-bottom: 120px"
