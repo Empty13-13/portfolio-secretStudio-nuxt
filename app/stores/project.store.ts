@@ -17,7 +17,6 @@ export const useProjectStore = defineStore("project", () => {
       type: "Веб-сайт(Landing-page)",
       projectLink: "demirs",
       globalLink: "#",
-      globalLinkTitle: "demirs-global.com",
       addInfo: `Ещё какая-то дополнительная информация`,
     },
     {
@@ -32,7 +31,6 @@ export const useProjectStore = defineStore("project", () => {
       type: "Веб-сайт(Landing-page)",
       projectLink: "botnectic",
       globalLink: "#",
-      globalLinkTitle: "bothnetic.com",
       addInfo: `Ещё какая-то дополнительная информация`,
     },
     {
@@ -46,7 +44,6 @@ export const useProjectStore = defineStore("project", () => {
       imgSrc: _getImagesLinks("solbreakfast", 5),
       type: "Горизонтальный Landing-page",
       projectLink: "solbreakfast",
-      globalLinkTitle: "solbreakfast.com",
     },
     {
       id: 4,
@@ -55,13 +52,11 @@ export const useProjectStore = defineStore("project", () => {
 
 Сайт воссоздает эстетику классических компьютерных интерфейсов 1980-х, предлагая пользователям аутентичный опыт взаимодействия через командную строку. Монохромная цветовая гамма и шрифты семейства Monospace погружают аудиторию в атмосферу хакерской культуры, сохраняя при этом актуальную функциональность.`,
       datetime: new Date("2024-01-01"),
-      tags: ["HTML/CSS/JS", "Web-design(Figma)", "Адаптивный подход", "jekyll"],
+      tags: ["jekyll", "Дополнительные модули", "Адаптивный подход"],
       imgSrc: _getImagesLinks("chainhacker", 4),
-      type: "Веб-сайт(Landing-page)",
+      type: "Блог",
       projectLink: "chainhacker",
-      globalLink: "#",
-      globalLinkTitle: "chainhacker.com",
-      addInfo: `Ещё какая-то дополнительная информация`,
+      // addInfo: `Ещё какая-то дополнительная информация`,
     },
     {
       id: 5,
@@ -75,7 +70,6 @@ export const useProjectStore = defineStore("project", () => {
       type: "Веб-сайт(Landing-page)",
       projectLink: "rusodin",
       globalLink: "#",
-      globalLinkTitle: "rusodin.com",
       addInfo: `Ещё какая-то дополнительная информация`,
     },
     {
@@ -155,7 +149,6 @@ export const useProjectStore = defineStore("project", () => {
       type: "Веб-приложение",
       projectLink: "bunker-online",
       globalLink: "https://bunker-online.com/",
-      globalLinkTitle: "Bunker-online.com",
       addInfo: `Поддержка проекта ведется уже больше года и постоянно дополняется`,
     },
   ]);
