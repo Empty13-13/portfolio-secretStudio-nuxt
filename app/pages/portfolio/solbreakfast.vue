@@ -36,7 +36,7 @@
         <template #title>01 / ЗАДАЧА</template>
         <template #default>
           <div class="portfolio__row rowRight">
-            <div class="portfolio__title titlePortfolio">Цифровое искусство. Живой характер.</div>
+            <div class="portfolio__title">Цифровое искусство. Живой характер.</div>
             <div class="portfolio__column">
               <p class="portfolio__description">
                 SOLBREAKFAST — NFT-проект на Solana, в котором привычный завтрак становится частью необычного
@@ -58,7 +58,7 @@
         <template #default>
           <div class="portfolio__column">
             <div class="portfolio__row rowLeft">
-              <div class="portfolio__title titlePortfolio">От первого впечатления к деталям коллекции</div>
+              <div class="portfolio__title">От первого впечатления к деталям коллекции</div>
               <p class="portfolio__description">
                 История строится вокруг самих работ: сначала — знакомство с миром, затем — коллекция и её применение.
               </p>
@@ -93,7 +93,7 @@
         <template #title>03 / ДИЗАЙН-РЕШЕНИЯ</template>
         <template #default>
           <div class="portfolio__row rowRight">
-            <div class="portfolio__title titlePortfolio">Иллюстрации - в центре внимания</div>
+            <div class="portfolio__title">Иллюстрации - в центре внимания</div>
             <div class="portfolio__column">
               <p class="portfolio__description">
                 Нейтральная типографика, белая плоскость сайта и крупный масштаб изображений оставляют главный акцент на
@@ -109,7 +109,7 @@
           />
 
           <div class="portfolio__row rowRight">
-            <div class="portfolio__title titlePortfolio">Искусство за пределами сайта</div>
+            <div class="portfolio__title">Искусство за пределами сайта</div>
             <p class="portfolio__description">
               Сцены продолжают жить в шапках Twitter: широкий формат 3:1 превращает работу в часть личного профиля.
               Примеры в реальном окружении объясняют этот сценарий нагляднее, чем отдельный арт.
@@ -122,7 +122,7 @@
           />
 
           <div class="portfolio__row rowRight">
-            <div class="portfolio__title titlePortfolio">Детали, которые хочется рассматривать</div>
+            <div class="portfolio__title">Детали, которые хочется рассматривать</div>
             <p class="portfolio__description">
               В сценах спрятаны отсылки к известным NFT-коллекциям. Отдельный экран с узнаваемыми знаками раскрывает
               этот слой проекта и даёт ещё один повод вернуться к иллюстрациям.
@@ -141,7 +141,7 @@
         <template #title>04 / АДАПТИВ</template>
         <template #default>
           <div class="portfolio__row rowRight">
-            <div class="portfolio__title titlePortfolio">Тот же характер. Другой масштаб.</div>
+            <div class="portfolio__title">Тот же характер. Другой масштаб.</div>
             <div class="portfolio__column">
               <p class="portfolio__description">
                 На узком экране сохраняются белая основа, типографическая иерархия и акцент на арте. Компоновка
@@ -167,7 +167,7 @@
             <div class="portfolio__wrapper wrapper">
               <NuxtPicture quality="70" loading="lazy" src="/img/portfolio/solbreakfast/in/resultWrapper.png" />
             </div>
-            <div class="portfolio__title titlePortfolio">Не просто витрина NFT, а знакомство с миром SOLBREAKFAST.</div>
+            <div class="portfolio__title">Не просто витрина NFT, а знакомство с миром SOLBREAKFAST.</div>
             <p class="portfolio__description">
               Лендинг объединяет коллекцию, сценарий использования арта и культурные отсылки в одной визуальной истории.
               Интерфейс остаётся сдержанным, чтобы характер проекта раскрывался через сами работы.
