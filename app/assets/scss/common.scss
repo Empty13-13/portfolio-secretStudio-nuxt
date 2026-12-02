@@ -3,25 +3,6 @@
 @use "breakPoints" as *;
 @use "base/mixins" as *;
 
-.titlePortfolio {
-  font-weight : 600;
-  font-size   : 52px;
-  line-height : 1.15;
-  
-  @media (max-width : $pc) {
-    font-size : 45px;
-  }
-  @media (max-width : $tablet) {
-    font-size : 38px;
-  }
-  @media (max-width : $mobile) {
-    font-size : 31px;
-  }
-  @media (max-width : $mobileSmall) {
-    font-size : 26px;
-  }
-}
-
 .titleH2 {
   font-family   : "JetBrains Mono", Inter, sans-serif;
   font-size     : 17px;
@@ -30,16 +11,6 @@
   align-items   : center;
   margin-bottom : 22px;
   color         : $whiteGrayColor;
-  
-  //&::before {
-  //  content: '';
-  //  background: $mainColor;
-  //  margin-right: 7px;
-  //  width: 10px;
-  //  height: 10px;
-  //  border-radius: 50%;
-  //  display: inline-block;
-  //}
 }
 
 .descriptionH2 {

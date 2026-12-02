@@ -37,6 +37,22 @@
   }
   
   &__title {
+    font-weight : 600;
+    font-size   : 52px;
+    line-height : 1.15;
+    
+    @media (max-width : $pc) {
+      font-size : 45px;
+    }
+    @media (max-width : $tablet) {
+      font-size : 38px;
+    }
+    @media (max-width : $mobile) {
+      font-size : 31px;
+    }
+    @media (max-width : $mobileSmall) {
+      font-size : 26px;
+    }
   }
   
   &__row {
