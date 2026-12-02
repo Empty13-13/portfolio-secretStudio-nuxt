@@ -4,7 +4,7 @@ import {fileURLToPath} from "node:url";
 export default defineNuxtConfig({
   compatibilityDate: "2026-11-27",
   devtools: {enabled: true},
-  ssr: false,
+  ssr: true,
   site: {
     url: "https://example.com",
     name: "Jazz code",
