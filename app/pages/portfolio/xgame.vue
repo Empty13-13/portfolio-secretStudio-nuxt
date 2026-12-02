@@ -157,7 +157,7 @@
           </div>
         </template>
       </TheInfoBlock>
-      <TheInfoBlock>
+      <TheInfoBlock id="game">
         <template #title>06 / ИГРА В КЕЙСЕ</template>
         <template #default>
           <h3 class="portfolio__title">Теперь — ваша очередь</h3>
@@ -167,7 +167,6 @@
           <TheGame />
         </template>
       </TheInfoBlock>
-
       <TheInfoBlock>
         <template #title>07 / ИТОГ</template>
         <template #default>
