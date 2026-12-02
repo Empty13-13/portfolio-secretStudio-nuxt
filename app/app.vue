@@ -1,30 +1,34 @@
 <script setup lang="ts">
-useHead({
-  title: "Веб-студия Secret Code",
-  meta: [{name: "description", content: "Разработка веб-приложений всех категорий"}],
-  htmlAttrs: {
-    lang: "ru",
-  },
-  link: [{rel: "icon", type: "image/x-icon", href: "/favicon.ico"}],
-});
+  useHead({
+    title: "",
+    meta: [{name: "description", content: "Разработка веб-приложений всех категорий"}],
+    htmlAttrs: {
+      lang: "ru",
+    },
+    link: [{rel: "icon", type: "image/x-icon", href: "/favicon.ico"}],
+  });
 
-const scrollStore = useScrollStore()
+  const scrollStore = useScrollStore();
 
-onMounted(() => {
-  document.addEventListener("scroll", () => {
-    scrollStore.actualScrollY = window.scrollY
-  }, {passive: true})
-})
+  onMounted(() => {
+    document.addEventListener(
+      "scroll",
+      () => {
+        scrollStore.actualScrollY = window.scrollY;
+      },
+      {passive: true}
+    );
+  });
 </script>
 
 <template>
   <div>
     <NuxtLayout>
-      <NuxtPage/>
+      <NuxtPage />
     </NuxtLayout>
   </div>
 </template>
 
 <style lang="scss">
-@use "@/assets/scss/style.scss";
+  @use "@/assets/scss/style.scss";
 </style>

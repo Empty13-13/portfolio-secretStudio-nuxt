@@ -12,6 +12,8 @@
       img3?: string;
       preload?: boolean;
       loading?: "lazy" | "eager";
+      mainDescription?: string;
+      withoutBackground?: boolean;
     }>(),
     {
       fit: "cover",
@@ -25,12 +27,14 @@
       imgSrc: undefined,
       preload: false,
       loading: undefined,
+      mainDescription: undefined,
+      withoutBackground: false,
     }
   );
 </script>
 
 <template>
-  <div class="innerImage">
+  <div class="innerImage" :class="{mobile: isMobile, withoutBackground}">
     <NuxtPicture
       v-if="imgSrcWrapper"
       class="wrapperImg"
@@ -51,7 +55,8 @@
       :height="height"
       :preload="preload"
     />
-    <div v-else-if="img1 && img2 && img3" class="innerImage__mobile">
+    <p class="innerImage__description numeric">{{ mainDescription }}</p>
+    <div v-if="isMobile && img1 && img2 && img3" class="innerImage__mobile">
       <NuxtPicture
         class="mobileImg"
         :src="img1"
@@ -94,6 +99,17 @@
     padding: 65px;
     position: relative;
     overflow: hidden;
+    flex-direction: column;
+
+    &.mobile {
+      flex-direction: row;
+    }
+
+    &.withoutBackground {
+      padding: 0;
+      background-color: transparent;
+      overflow: visible;
+    }
 
     @media (max-width: $pc) {
       padding: 55px;
@@ -132,7 +148,7 @@
 
       @media (any-hover: hover) {
         &:hover {
-          scale: 1.1;
+          scale: 1.075;
         }
       }
 
@@ -145,6 +161,12 @@
       @media (max-width: $mobileSmall) {
         filter: drop-shadow(4px 4px 8px #000000);
       }
+    }
+
+    &__description {
+      margin-top: 24px;
+      display: inline;
+      width: 100%;
     }
   }
 

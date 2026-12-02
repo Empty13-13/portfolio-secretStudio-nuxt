@@ -91,6 +91,16 @@
     color : $yellowColor;
   }
   
+  &.fz14 {
+    font-size : 14px;
+    @media (max-width:$tablet){
+      font-size : 13px;
+    }
+    @media (max-width : $mobile) {
+      font-size : 12px;
+    }
+  }
+  
   &.fz16 {
     font-size : 16px;
     
