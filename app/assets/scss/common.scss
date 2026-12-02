@@ -84,7 +84,19 @@
   color       : #A4A4A1;
   
   @media (max-width : $mobile) {
-    font-size   : 14px;
+    font-size : 14px;
+  }
+  
+  &.ylw {
+    color : $yellowColor;
+  }
+  
+  &.fz16 {
+    font-size : 16px;
+    
+    @media (max-width : $mobile) {
+      font-size : 14px;
+    }
   }
 }
 

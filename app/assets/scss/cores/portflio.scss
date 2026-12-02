@@ -1,4 +1,5 @@
 @use "../breakPoints" as *;
+@use "../base/mixins" as mixins;
 
 .portfolio {
   &__body {
@@ -7,7 +8,7 @@
     gap            : 120px;
     
     @media (max-width : $tablet) {
-      gap : 1000px;
+      gap : 100px;
     }
     @media (max-width : $mobile) {
       gap : 80px;
@@ -52,6 +53,59 @@
     }
     @media (max-width : $mobileSmall) {
       font-size : 26px;
+    }
+    
+    &.title {
+      font-weight : 600;
+      font-size   : 76px;
+      line-height : 135%;
+      
+      @media (max-width : $pc) {
+        font-size : 66px;
+      }
+      @media (max-width : $tablet) {
+        font-size : 51px;
+      }
+      @media (max-width : $mobile) {
+        font-size : 46px;
+      }
+      @media (max-width : $mobileSmall) {
+        font-size : 35px;
+      }
+    }
+    
+    &.fz26 {
+      font-size : 26px;
+      
+      @media (max-width : $pc) {
+        font-size : 25px;
+      }
+      @media (max-width : $tablet) {
+        font-size : 24px;
+      }
+      @media (max-width : $mobile) {
+        font-size : 23px;
+      }
+      @media (max-width : $mobileSmall) {
+        font-size : 21px;
+      }
+    }
+    
+    &.fz42 {
+      font-size : 42px;
+      
+      @media (max-width : $pc) {
+        font-size : 37px;
+      }
+      @media (max-width : $tablet) {
+        font-size : 32px;
+      }
+      @media (max-width : $mobile) {
+        font-size : 27px;
+      }
+      @media (max-width : $mobileSmall) {
+        font-size : 22px;
+      }
     }
   }
   
@@ -98,6 +152,11 @@
     display        : flex;
     flex-direction : column;
     gap            : 50px;
+    
+    &.center {
+      justify-content: center;
+      align-items: center;
+    }
   }
   
   &__description {
@@ -117,16 +176,82 @@
     @media (max-width : $mobileSmall) {
       font-size : 20px;
     }
+    
+    &.title {
+      font-size : 26px;
+      @include mixins.adaptiveValue("font-size", 26, 22);
+    }
+    &.fz22  {
+      font-size : 22px;
+      
+      @media (max-width : $pc) {
+        font-size : 21px;
+      }
+      @media (max-width : $tablet) {
+        font-size : 20px;
+      }
+      @media (max-width : $mobile) {
+        font-size : 19px;
+      }
+      @media (max-width : $mobileSmall) {
+        font-size : 18px;
+      }
+    }
+    &.fz26  {
+      font-size : 26px;
+      
+      @media (max-width : $pc) {
+        font-size : 25px;
+      }
+      @media (max-width : $tablet) {
+        font-size : 24px;
+      }
+      @media (max-width : $mobile) {
+        font-size : 23px;
+      }
+      @media (max-width : $mobileSmall) {
+        font-size : 22px;
+      }
+    }
+    &.fz28  {
+      font-size : 28px;
+      
+      @media (max-width : $pc) {
+        font-size : 27px;
+      }
+      @media (max-width : $tablet) {
+        font-size : 26px;
+      }
+      @media (max-width : $mobile) {
+        font-size : 25px;
+      }
+      @media (max-width : $mobileSmall) {
+        font-size : 24px;
+      }
+    }
   }
   
   &__description2 {
     font-size   : 22px;
     line-height : 1.42;
     color       : rgba(255, 255, 255, 0.5);
+    
+    @media (max-width : $pc) {
+      font-size : 21px;
+    }
+    @media (max-width : $tablet) {
+      font-size : 20px;
+    }
+    @media (max-width : $mobile) {
+      font-size : 19px;
+    }
+    @media (max-width : $mobileSmall) {
+      font-size : 18px;
+    }
   }
   
   &__miniBlock {
-    margin-top     : 60px;
+    //margin-top     : 60px;
     display        : flex;
     flex-direction : column;
     gap            : 15px;
@@ -136,5 +261,10 @@
     font-weight : 600;
     font-size   : 26px;
     line-height : 1.385;
+  }
+  
+  &__colorBlock {
+    width: 219px;
+    height: 104px;
   }
 }
