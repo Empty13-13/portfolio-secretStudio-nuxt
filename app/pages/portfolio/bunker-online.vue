@@ -50,6 +50,7 @@
               width: 1920,
               height: 2167,
             }"
+            background-color="transparent"
           />
           <div class="numeric fz14">Игровой интерфейс и его элементы</div>
         </template>

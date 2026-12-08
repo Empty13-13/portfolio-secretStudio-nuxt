@@ -1,4 +1,6 @@
 <script lang="ts" setup="">
+  import type {HexColor} from "~~/interfaces/core.ts";
+
   interface CropCoordinates {
     left: number;
     top: number;
@@ -23,6 +25,7 @@
       mainDescription?: string;
       withoutBackground?: boolean;
       wrapperCrop?: CropCoordinates;
+      backgroundColor?: HexColor;
     }>(),
     {
       fit: "cover",
@@ -40,12 +43,17 @@
       withoutBackground: false,
       type: undefined,
       wrapperCrop: undefined,
+      backgroundColor: undefined,
     }
   );
 </script>
 
 <template>
-  <div class="innerImage" :class="[isMobile && 'mobile', withoutBackground && 'withoutBackground', type]">
+  <div
+    class="innerImage"
+    :class="[isMobile && 'mobile', withoutBackground && 'withoutBackground', type]"
+    :style="backgroundColor ? `background-color:${backgroundColor}` : ''"
+  >
     <div
       v-if="imgSrcWrapper && wrapperCrop"
       class="wrapperImg__cnt"
@@ -75,7 +83,6 @@
       width="100%"
       height="100%"
       :modifiers="{blur: 4, quality: 20}"
-      :style="wrapperCrop ? wrapperCropStyle : {}"
     />
     <NuxtPicture
       v-if="!isMobile"
@@ -229,6 +236,7 @@
     width: 100%;
     height: 100%;
     z-index: 0;
+    pointer-events: none;
 
     & :deep(img) {
       object-fit: cover;
@@ -241,6 +249,7 @@
       overflow: hidden;
       top: 0;
       left: 0;
+      pointer-events: none;
     }
   }
 
