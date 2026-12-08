@@ -161,6 +161,12 @@
         grid-template-columns : 1fr;
       }
     }
+    &.rowLeftBig {
+      grid-template-columns : 1.8fr 1fr;
+      @media (max-width : $tablet) {
+        grid-template-columns : 1fr;
+      }
+    }
   }
   
   &__column {
