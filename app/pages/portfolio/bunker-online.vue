@@ -809,8 +809,9 @@
       }
 
       &__column {
-        display: flex;
-        flex-direction: column;
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr 1fr 1fr 1fr;
         gap: 10px;
       }
 
@@ -821,6 +822,9 @@
         color: #eeeeee;
         padding: 10px 14px;
         background-color: #161616;
+        display: flex;
+        justify-content: center;
+        align-items: center;
         text-align: center;
       }
     }
