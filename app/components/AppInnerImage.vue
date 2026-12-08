@@ -1,4 +1,11 @@
 <script lang="ts" setup="">
+  interface CropCoordinates {
+    left: number;
+    top: number;
+    width: number;
+    height: number;
+  }
+
   withDefaults(
     defineProps<{
       imgSrc?: string;
@@ -7,6 +14,7 @@
       width?: string;
       height?: string;
       isMobile?: boolean;
+      type?: "cropDown";
       img1?: string;
       img2?: string;
       img3?: string;
@@ -14,6 +22,7 @@
       loading?: "lazy" | "eager";
       mainDescription?: string;
       withoutBackground?: boolean;
+      wrapperCrop?: CropCoordinates;
     }>(),
     {
       fit: "cover",
@@ -29,20 +38,44 @@
       loading: undefined,
       mainDescription: undefined,
       withoutBackground: false,
+      type: undefined,
+      wrapperCrop: undefined,
     }
   );
 </script>
 
 <template>
-  <div class="innerImage" :class="{mobile: isMobile, withoutBackground}">
+  <div class="innerImage" :class="[isMobile && 'mobile', withoutBackground && 'withoutBackground', type]">
+    <div
+      v-if="imgSrcWrapper && wrapperCrop"
+      class="wrapperImg__cnt"
+      :style="{
+        width: `${wrapperCrop.width}px`,
+        height: `${wrapperCrop.height}px`,
+      }"
+    >
+      <NuxtPicture
+        class="wrapperImg"
+        :src="imgSrcWrapper"
+        fit="cover"
+        width="100%"
+        height="100%"
+        :modifiers="{blur: 4, quality: 20}"
+        :style="{
+          left: `-${wrapperCrop.left}px`,
+          top: `-${wrapperCrop.top}px`,
+        }"
+      />
+    </div>
     <NuxtPicture
-      v-if="imgSrcWrapper"
+      v-else-if="imgSrcWrapper"
       class="wrapperImg"
       :src="imgSrcWrapper"
       fit="cover"
       width="100%"
       height="100%"
       :modifiers="{blur: 4, quality: 20}"
+      :style="wrapperCrop ? wrapperCropStyle : {}"
     />
     <NuxtPicture
       v-if="!isMobile"
@@ -55,7 +88,7 @@
       :height="height"
       :preload="preload"
     />
-    <p class="innerImage__description numeric">{{ mainDescription }}</p>
+    <p v-if="mainDescription && type !== 'cropDown'" class="innerImage__description numeric">{{ mainDescription }}</p>
     <div v-if="isMobile && img1 && img2 && img3" class="innerImage__mobile">
       <NuxtPicture
         class="mobileImg"
@@ -105,12 +138,6 @@
       flex-direction: row;
     }
 
-    &.withoutBackground {
-      padding: 0;
-      background-color: transparent;
-      overflow: visible;
-    }
-
     @media (max-width: $pc) {
       padding: 55px;
     }
@@ -118,20 +145,10 @@
       padding: 40px;
     }
     @media (max-width: $mobile) {
-      padding: 30px;
+      padding: 25px;
     }
     @media (max-width: $mobileSmall) {
-      padding: 20px;
-    }
-
-    &__mobile {
-      position: relative;
-      z-index: 2;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 20px;
-      justify-content: space-evenly;
-      width: 100%;
+      padding: 15px;
     }
 
     .mainImg {
@@ -163,10 +180,38 @@
       }
     }
 
+    &.withoutBackground {
+      padding: 0;
+      background-color: transparent;
+      overflow: visible;
+    }
+
+    &.cropDown {
+      padding-bottom: 0 !important;
+
+      .mainImg {
+        border-radius: 15px 15px 0 0;
+        border-bottom: none;
+      }
+    }
+
+    &__mobile {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: space-evenly;
+      width: 100%;
+    }
+
     &__description {
       margin-top: 24px;
+      margin-bottom: 24px;
       display: inline;
       width: 100%;
+      z-index: 2;
+      font-size: 16px;
     }
   }
 
@@ -183,11 +228,19 @@
     top: 0;
     width: 100%;
     height: 100%;
+    z-index: 0;
 
     & :deep(img) {
       object-fit: cover;
       width: 100%;
       height: 100%;
+    }
+
+    &__cnt {
+      position: absolute;
+      overflow: hidden;
+      top: 0;
+      left: 0;
     }
   }
 
