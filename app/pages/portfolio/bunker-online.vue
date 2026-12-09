@@ -415,12 +415,12 @@
               <div class="info-scenes__column">
                 <hr class="hr" />
                 <h4 class="info-scenes__title">Что учли в сценарии</h4>
-                <ul class="info-scenes__list">
-                  <li class="info-scenes__item">Актуальные публичные игры</li>
-                  <li class="info-scenes__item">Приватные игровые комнаты</li>
-                  <li class="info-scenes__item">Ограничения на создание игр</li>
-                  <li class="info-scenes__item">Управление участниками в лобби</li>
-                  <li class="info-scenes__item">Предупреждения о контенте 18+ для соответствующих паков</li>
+                <ul class="info-scenes__list list">
+                  <li class="info-scenes__item list__item">Актуальные публичные игры</li>
+                  <li class="info-scenes__item list__item">Приватные игровые комнаты</li>
+                  <li class="info-scenes__item list__item">Ограничения на создание игр</li>
+                  <li class="info-scenes__item list__item">Управление участниками в лобби</li>
+                  <li class="info-scenes__item list__item">Предупреждения о контенте 18+ для соответствующих паков</li>
                 </ul>
               </div>
               <div class="block-gallery-scenes _5">
@@ -469,6 +469,47 @@
               />
             </div>
           </div>
+          <div class="generation">
+            <hr class="hr" />
+            <h3 class="generation__globalTitle numeric fz14">01 / ГЕНЕРАЦИЯ</h3>
+            <div class="generation__row">
+              <div class="generation__column">
+                <h4 class="generation__title mainTitle fz55">Динамическая генерация игрового мира</h4>
+                <p class="generation__description descriptionP">
+                  При создании игровой сессии сервер формирует случайные характеристики игроков и параметры игрового
+                  мира на основе данных из базы.
+                </p>
+                <ul class="generation__list list _pc">
+                  <li class="list__item">Генерация характеристик персонажей</li>
+                  <li class="list__item">Генерация параметров бункера</li>
+                  <li class="list__item">Степени заболеваний</li>
+                  <li class="list__item">Стаж специальностей</li>
+                  <li class="list__item">Стандартные и пользовательские наборы данных</li>
+                </ul>
+              </div>
+              <div class="generation__column">
+                <AppInnerImage
+                  :img-src="`/img/portfolio/bunkerOnline/in/6.1.png`"
+                  img-src-wrapper="/img/portfolio/bunkerOnline/in/wrapper2.png"
+                  :width="709"
+                  :height="352"
+                  :wrapper-crop="{
+                    top: 459,
+                    left: 0,
+                    width: 1458,
+                    height: 1314,
+                  }"
+                />
+                <ul class="generation__list list _mobile">
+                  <li class="list__item">Генерация характеристик персонажей</li>
+                  <li class="list__item">Генерация параметров бункера</li>
+                  <li class="list__item">Степени заболеваний</li>
+                  <li class="list__item">Стаж специальностей</li>
+                  <li class="list__item">Стандартные и пользовательские наборы данных</li>
+                </ul>
+              </div>
+            </div>
+          </div>
         </template>
       </TheInfoBlock>
     </div>
@@ -488,6 +529,27 @@
     margin-top: -40px;
 
     @include adaptiveValue("font-size", 70, 35);
+
+    &.fz55 {
+      font-weight: 600;
+      font-size: 55px;
+      line-height: 105%;
+      letter-spacing: -0.04em;
+      margin: 0;
+
+      @media (max-width: $pc) {
+        font-size: 40px;
+      }
+      @media (max-width: $tablet) {
+        font-size: 32px;
+      }
+      @media (max-width: $mobile) {
+        font-size: 30px;
+      }
+      @media (max-width: $mobileSmall) {
+        font-size: 27px;
+      }
+    }
   }
   .descriptionP {
     font-size: 24px;
@@ -505,6 +567,41 @@
     }
     @media (max-width: $mobileSmall) {
       font-size: 16px;
+    }
+  }
+  .list {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+
+    @media (max-width: $tablet) {
+      gap: 8px;
+    }
+    @media (max-width: $mobile) {
+      gap: 7px;
+    }
+
+    &__item {
+      font-size: 20px;
+      line-height: 145%;
+      color: #b5b5b5;
+
+      &::before {
+        content: "- ";
+      }
+
+      @media (max-width: $pc) {
+        font-size: 19px;
+      }
+      @media (max-width: $tablet) {
+        font-size: 17px;
+      }
+      @media (max-width: $mobile) {
+        font-size: 16px;
+      }
+      @media (max-width: $mobileSmall) {
+        font-size: 15px;
+      }
     }
   }
 
@@ -1310,39 +1407,9 @@
       }
 
       &__list {
-        display: flex;
-        flex-direction: column;
-        gap: 9px;
-
-        @media (max-width: $tablet) {
-          gap: 8px;
-        }
-        @media (max-width: $mobile) {
-          gap: 7px;
-        }
       }
 
       &__item {
-        font-size: 20px;
-        line-height: 145%;
-        color: #b5b5b5;
-
-        &::before {
-          content: "- ";
-        }
-
-        @media (max-width: $pc) {
-          font-size: 19px;
-        }
-        @media (max-width: $tablet) {
-          font-size: 17px;
-        }
-        @media (max-width: $mobile) {
-          font-size: 16px;
-        }
-        @media (max-width: $mobileSmall) {
-          font-size: 15px;
-        }
       }
 
       .block-gallery-scenes {
@@ -1410,6 +1477,62 @@
         margin-top: 22px;
       }
       @media (max-width: $mobile) {
+        margin-top: 20px;
+      }
+    }
+  }
+  .generation {
+    &__globalTitle {
+      margin-bottom: 15px;
+
+      @media (max-width: $mobile) {
+        margin-bottom: 10px;
+      }
+    }
+
+    &__row {
+      display: grid;
+      grid-template-columns: 40fr 58.8fr;
+      gap: 50px;
+
+      @media (max-width: $pc) {
+        gap: 40px;
+      }
+      @media (max-width: $tablet) {
+        gap: 25px;
+      }
+      @media (max-width: $mobile) {
+        gap: 20px;
+        grid-template-columns: 1fr;
+      }
+    }
+
+    &__column {
+    }
+
+    &__title {
+      margin-bottom: 30px !important;
+
+      @media (max-width: $mobile) {
+        margin-bottom: 20px !important;
+      }
+    }
+
+    &__description {
+      margin-bottom: 5px;
+    }
+
+    &__list {
+      &._pc {
+        @media (max-width: $mobile) {
+          display: none;
+        }
+      }
+      &._mobile {
+        @media (min-width: $mobile) {
+          display: none;
+        }
+
         margin-top: 20px;
       }
     }
