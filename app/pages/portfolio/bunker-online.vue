@@ -443,6 +443,34 @@
           </div>
         </template>
       </TheInfoBlock>
+      <TheInfoBlock>
+        <template #title>06 / Core Gameplay</template>
+        <template #default>
+          <div class="gameplay">
+            <div class="gameplay__top">
+              <h3 class="gameplay__title">Спроектировали собственную игровую реальность</h3>
+              <p class="gameplay__description descriptionP">
+                В основе Bunker Online находится многопользовательская игровая система, объединяющая динамическую
+                генерацию характеристик, управление игровыми сценариями и взаимодействие участников в реальном времени.
+              </p>
+            </div>
+            <div class="gameplay__img">
+              <AppInnerImage
+                :img-src="`/img/portfolio/bunkerOnline/in/6.png`"
+                img-src-wrapper="/img/portfolio/bunkerOnline/in/wrapper2.png"
+                :width="1332"
+                :height="662"
+                :wrapper-crop="{
+                  top: 459,
+                  left: 0,
+                  width: 1458,
+                  height: 1314,
+                }"
+              />
+            </div>
+          </div>
+        </template>
+      </TheInfoBlock>
     </div>
   </NuxtLayout>
 </template>
@@ -1321,6 +1349,68 @@
         @media (max-width: $tablet) {
           flex: 0 0 60%;
         }
+      }
+    }
+  }
+
+  .gameplay {
+    &__top {
+      @media (max-width: $tablet) {
+        display: grid;
+        grid-template-columns: 1.1fr 1fr;
+        gap: 30px;
+      }
+      @media (max-width: $mobile) {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+    }
+
+    &__title {
+      display: inline-block;
+      font-weight: 600;
+      font-size: 82px;
+      line-height: 105%;
+      letter-spacing: -0.04em;
+      max-width: 1320px;
+      margin-bottom: 30px;
+
+      @media (max-width: $pc) {
+        font-size: 62px;
+      }
+      @media (max-width: $tablet) {
+        font-size: 46px;
+      }
+      @media (max-width: $mobile) {
+        font-size: 41px;
+        margin-bottom: 0;
+      }
+      @media (max-width: $mobileSmall) {
+        font-size: 36px;
+      }
+    }
+
+    &__description {
+      display: inline-block;
+      max-width: 850px;
+      margin-left: 30%;
+
+      @media (max-width: $tablet) {
+        margin: 0;
+      }
+    }
+
+    &__img {
+      margin-top: 65px;
+
+      @media (max-width: $pc) {
+        margin-top: 45px;
+      }
+      @media (max-width: $tablet) {
+        margin-top: 22px;
+      }
+      @media (max-width: $mobile) {
+        margin-top: 20px;
       }
     }
   }
