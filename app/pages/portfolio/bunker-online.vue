@@ -6,7 +6,6 @@
   import type {ProjectType} from "~~/interfaces/project.interface.ts";
   import numFormatter from "~/utlis/numFormatter.ts";
   import StepArrow from "~/assets/svg/stepArrow.svg";
-  import Step4Diagram from "~/assets/svg/portfolio/bunkerOnline/step-4-giagram.svg";
 
   const projectStore = useProjectStore();
 
@@ -32,6 +31,87 @@
     "UX/UI",
     "Разработка",
     "Развитие",
+  ];
+
+  interface UserExpData {
+    id: number;
+    title: string;
+    img: string;
+    width: number;
+    height: number;
+    wrapperCrop: {
+      left: number;
+      top: number;
+      width: number;
+      height: number;
+    };
+  }
+  const userExpData: UserExpData[] = [
+    {
+      id: 1,
+      title: "Главная страница",
+      img: "4.1.jpg",
+      width: 882,
+      height: 463,
+      wrapperCrop: {
+        left: 138,
+        top: 0,
+        width: 1920,
+        height: 2167,
+      },
+    },
+    {
+      id: 2,
+      title: "Создание игры",
+      img: "4.2.jpg",
+      width: 479,
+      height: 298,
+      wrapperCrop: {
+        left: 1188,
+        top: 40,
+        width: 1920,
+        height: 2167,
+      },
+    },
+    {
+      id: 3,
+      title: "Настройка сценария",
+      img: "4.3.png",
+      width: 510,
+      height: 122,
+      wrapperCrop: {
+        left: 263,
+        top: 107,
+        width: 1144,
+        height: 1291,
+      },
+    },
+    {
+      id: 4,
+      title: "Лобби",
+      img: "4.4.jpg",
+      width: 661,
+      height: 396,
+      wrapperCrop: {
+        top: 775,
+        left: 858,
+        width: 1920,
+        height: 2167,
+      },
+    },
+    {
+      id: 5,
+      title: "Игровая сессия",
+      img: "4.5.png",
+      width: 858,
+      height: 424,
+      wrapperCrop: {
+        top: 76,
+        left: 103,
+        width: 1792,
+        height: 1024,
+      },
+    },
   ];
 </script>
 
@@ -247,6 +327,122 @@
           </div>
         </template>
       </TheInfoBlock>
+      <TheInfoBlock>
+        <template #title>05 / User Experience</template>
+        <template #default>
+          <div class="scenes">
+            <div class="scenes__top">
+              <h3 class="scenes__title mainTitle">От первого посещения до погружения в игру</h3>
+              <p class="scenes__description descriptionP">
+                Мы спроектировали последовательный пользовательский сценарий: от знакомства с платформой и выбора
+                комнаты до настройки сценария и начала игры с другими участниками.
+              </p>
+            </div>
+            <div class="gallery-scenes">
+              <div class="gallery-scenes__row">
+                <div class="block-gallery-scenes _1">
+                  <div class="block-gallery-scenes__num numeric fz14">
+                    {{ numFormatter(userExpData[0]?.id!) }}
+                  </div>
+                  <h4 class="block-gallery-scenes__title">
+                    {{ userExpData[0]?.title }}
+                  </h4>
+                  <AppInnerImage
+                    :img-src="`/img/portfolio/bunkerOnline/in/${userExpData[0]?.img}`"
+                    img-src-wrapper="/img/portfolio/bunkerOnline/in/wrapperClassic.jpg"
+                    type="cropDown"
+                    class="block-gallery-scenes__img cropUp"
+                    :width="userExpData[0]?.width"
+                    :height="userExpData[0]?.height"
+                    :wrapper-crop="userExpData[0]?.wrapperCrop"
+                  />
+                </div>
+                <div class="block-gallery-scenes _2">
+                  <div class="block-gallery-scenes__num numeric fz14">
+                    {{ numFormatter(userExpData[1]?.id!) }}
+                  </div>
+                  <h4 class="block-gallery-scenes__title">
+                    {{ userExpData[1]?.title }}
+                  </h4>
+                  <AppInnerImage
+                    :img-src="`/img/portfolio/bunkerOnline/in/${userExpData[1]?.img}`"
+                    img-src-wrapper="/img/portfolio/bunkerOnline/in/wrapperClassic.jpg"
+                    type="cropDown"
+                    class="block-gallery-scenes__img minPadding"
+                    :width="userExpData[1]?.width"
+                    :height="userExpData[1]?.height"
+                    :wrapper-crop="userExpData[1]?.wrapperCrop"
+                  />
+                </div>
+              </div>
+              <div class="gallery-scenes__row">
+                <div class="block-gallery-scenes _3">
+                  <div class="block-gallery-scenes__num numeric fz14">
+                    {{ numFormatter(userExpData[2]?.id!) }}
+                  </div>
+                  <h4 class="block-gallery-scenes__title">
+                    {{ userExpData[2]?.title }}
+                  </h4>
+                  <AppInnerImage
+                    :img-src="`/img/portfolio/bunkerOnline/in/${userExpData[2]?.img}`"
+                    img-src-wrapper="/img/portfolio/bunkerOnline/in/wrapperClassic.jpg"
+                    class="block-gallery-scenes__img minPadding"
+                    :width="userExpData[2]?.width"
+                    :height="userExpData[2]?.height"
+                    :wrapper-crop="userExpData[2]?.wrapperCrop"
+                  />
+                </div>
+                <div class="block-gallery-scenes _4">
+                  <div class="block-gallery-scenes__num numeric fz14">
+                    {{ numFormatter(userExpData[3]?.id!) }}
+                  </div>
+                  <h4 class="block-gallery-scenes__title">
+                    {{ userExpData[3]?.title }}
+                  </h4>
+                  <AppInnerImage
+                    :img-src="`/img/portfolio/bunkerOnline/in/${userExpData[3]?.img}`"
+                    img-src-wrapper="/img/portfolio/bunkerOnline/in/wrapperClassic.jpg"
+                    type="cropDown"
+                    class="block-gallery-scenes__img cropUp"
+                    :width="userExpData[3]?.width"
+                    :height="userExpData[3]?.height"
+                    :wrapper-crop="userExpData[3]?.wrapperCrop"
+                  />
+                </div>
+              </div>
+            </div>
+            <div class="info-scenes">
+              <div class="info-scenes__column">
+                <hr class="hr" />
+                <h4 class="info-scenes__title">Что учли в сценарии</h4>
+                <ul class="info-scenes__list">
+                  <li class="info-scenes__item">Актуальные публичные игры</li>
+                  <li class="info-scenes__item">Приватные игровые комнаты</li>
+                  <li class="info-scenes__item">Ограничения на создание игр</li>
+                  <li class="info-scenes__item">Управление участниками в лобби</li>
+                  <li class="info-scenes__item">Предупреждения о контенте 18+ для соответствующих паков</li>
+                </ul>
+              </div>
+              <div class="block-gallery-scenes _5">
+                <div class="block-gallery-scenes__num numeric fz14">
+                  {{ numFormatter(userExpData[4]?.id!) }}
+                </div>
+                <h4 class="block-gallery-scenes__title">
+                  {{ userExpData[4]?.title }}
+                </h4>
+                <AppInnerImage
+                  :img-src="`/img/portfolio/bunkerOnline/in/${userExpData[4]?.img}`"
+                  img-src-wrapper="/img/portfolio/bunkerOnline/in/wrapper2.png"
+                  class="block-gallery-scenes__img"
+                  :width="userExpData[4]?.width"
+                  :height="userExpData[4]?.height"
+                  :wrapper-crop="userExpData[4]?.wrapperCrop"
+                />
+              </div>
+            </div>
+          </div>
+        </template>
+      </TheInfoBlock>
     </div>
   </NuxtLayout>
 </template>
@@ -264,6 +460,24 @@
     margin-top: -40px;
 
     @include adaptiveValue("font-size", 70, 35);
+  }
+  .descriptionP {
+    font-size: 24px;
+    line-height: 142%;
+    color: #b8b8b8;
+
+    @media (max-width: $pc) {
+      font-size: 22px;
+    }
+    @media (max-width: $tablet) {
+      font-size: 20px;
+    }
+    @media (max-width: $mobile) {
+      font-size: 18px;
+    }
+    @media (max-width: $mobileSmall) {
+      font-size: 16px;
+    }
   }
 
   .difficult {
@@ -826,6 +1040,287 @@
         justify-content: center;
         align-items: center;
         text-align: center;
+      }
+    }
+  }
+
+  .scenes {
+    &__top {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 60px;
+      margin-bottom: 60px;
+
+      @media (max-width: $pc) {
+        margin-bottom: 50px;
+      }
+      @media (max-width: 1100px) {
+        gap: 30px;
+      }
+      @media (max-width: $tablet) {
+        margin-bottom: 40px;
+      }
+      @media (max-width: $mobile) {
+        grid-template-columns: 1fr;
+        margin-bottom: 30px;
+        gap: 20px;
+      }
+      @media (max-width: $mobileSmall) {
+        margin-bottom: 20px;
+      }
+    }
+
+    &__title {
+      margin: 0;
+    }
+
+    &__description {
+      max-width: 458px;
+      margin-left: auto;
+
+      @media (max-width: $mobile) {
+        margin-left: 0;
+        max-width: none;
+      }
+    }
+
+    .gallery-scenes {
+      display: grid;
+      gap: 65px;
+
+      @media (max-width: $tablet) {
+        gap: 25px;
+      }
+      @media (max-width: $mobile) {
+        gap: 20px;
+      }
+
+      &__row {
+        display: grid;
+        gap: 80px;
+
+        @media (max-width: $tablet) {
+          gap: 25px;
+        }
+        @media (max-width: $mobile) {
+          gap: 20px;
+        }
+
+        &:nth-child(1) {
+          grid-template-columns: 66fr 34fr;
+          align-items: center;
+
+          @media (max-width: $tablet) {
+            grid-template-columns: 1fr 1fr;
+            align-items: flex-start;
+          }
+          @media (max-width: $mobile) {
+            grid-template-columns: 1fr;
+          }
+        }
+        &:nth-child(2) {
+          grid-template-columns: 40fr 50.2fr;
+
+          @media (max-width: $tablet) {
+            grid-template-columns: 1fr 1fr;
+          }
+          @media (max-width: $mobile) {
+            grid-template-columns: 1fr;
+          }
+
+          .block-gallery-scenes {
+            &:nth-child(1) {
+              margin-left: 96px;
+
+              @media (max-width: 1400px) {
+                margin-left: 50px;
+              }
+              @media (max-width: $tablet) {
+                margin-left: 0;
+              }
+
+              .block-gallery-scenes__img {
+                height: 70%;
+
+                @media (max-width: $tablet) {
+                  height: 100%;
+                }
+                @media (max-width: $mobile) {
+                  height: auto;
+                }
+              }
+            }
+            &:nth-child(2) {
+              margin-top: 10%;
+
+              @media (max-width: $tablet) {
+                margin-top: 0;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .block-gallery-scenes {
+      position: relative;
+
+      @media (min-width: $tablet) {
+        &:nth-child(1) {
+          &::after {
+            content: "";
+            position: absolute;
+            left: 100%;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: -1;
+            width: 300px;
+            height: 1px;
+            background-color: #4e4e4e;
+          }
+        }
+      }
+
+      &__num {
+        display: inline-block;
+        margin-right: 23px;
+      }
+
+      &__title {
+        display: inline-block;
+        font-weight: 600;
+        font-size: 20px;
+        line-height: 105%;
+        letter-spacing: -0.04em;
+        color: #e7e7e7;
+
+        @media (max-width: $pc) {
+          font-size: 19px;
+        }
+        @media (max-width: $tablet) {
+          font-size: 18px;
+        }
+        @media (max-width: $mobile) {
+          font-size: 17px;
+        }
+        @media (max-width: $mobileSmall) {
+          font-size: 16px;
+        }
+      }
+
+      &__img {
+        margin-top: 24px;
+
+        @media (max-width: $pc) {
+          margin-top: 20px;
+        }
+        @media (max-width: $tablet) {
+          margin-top: 10px;
+        }
+
+        &.cropUp {
+          padding-top: 0;
+
+          & :deep(.mainImg) {
+            border-radius: 0;
+            border-top: none;
+          }
+        }
+        &.minPadding {
+          padding: 18px 22px;
+        }
+      }
+    }
+
+    .info-scenes {
+      display: grid;
+      grid-template-columns: 33fr 66.2fr;
+      gap: 80px;
+      margin-top: 70px;
+
+      @media (max-width: $pc) {
+        margin-top: 50px;
+      }
+      @media (max-width: $tablet) {
+        display: flex;
+        flex-direction: row-reverse;
+        gap: 25px;
+        margin-top: 50px;
+      }
+      @media (max-width: $mobile) {
+        flex-direction: column-reverse;
+        margin-top: 20px;
+      }
+
+      &__column {
+      }
+
+      &__title {
+        font-weight: 600;
+        font-size: 45px;
+        line-height: 1.07;
+        letter-spacing: -0.04em;
+        margin-bottom: 30px;
+
+        @media (max-width: $pc) {
+          font-size: 38px;
+        }
+        @media (max-width: $tablet) {
+          margin-bottom: 20px;
+          font-size: 32px;
+        }
+        @media (max-width: $mobile) {
+          font-size: 30px;
+        }
+        @media (max-width: $mobileSmall) {
+          font-size: 27px;
+        }
+      }
+
+      .hr {
+        margin-top: 0;
+      }
+
+      &__list {
+        display: flex;
+        flex-direction: column;
+        gap: 9px;
+
+        @media (max-width: $tablet) {
+          gap: 8px;
+        }
+        @media (max-width: $mobile) {
+          gap: 7px;
+        }
+      }
+
+      &__item {
+        font-size: 20px;
+        line-height: 145%;
+        color: #b5b5b5;
+
+        &::before {
+          content: "- ";
+        }
+
+        @media (max-width: $pc) {
+          font-size: 19px;
+        }
+        @media (max-width: $tablet) {
+          font-size: 17px;
+        }
+        @media (max-width: $mobile) {
+          font-size: 16px;
+        }
+        @media (max-width: $mobileSmall) {
+          font-size: 15px;
+        }
+      }
+
+      .block-gallery-scenes {
+        @media (max-width: $tablet) {
+          flex: 0 0 60%;
+        }
       }
     }
   }

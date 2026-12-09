@@ -13,8 +13,8 @@
       imgSrc?: string;
       imgSrcWrapper?: string;
       fit?: string;
-      width?: string;
-      height?: string;
+      width?: string | number;
+      height?: string | number;
       isMobile?: boolean;
       type?: "cropDown";
       img1?: string;
@@ -149,10 +149,10 @@
       padding: 55px;
     }
     @media (max-width: $tablet) {
-      padding: 40px;
+      padding: 35px;
     }
     @media (max-width: $mobile) {
-      padding: 25px;
+      padding: 20px;
     }
     @media (max-width: $mobileSmall) {
       padding: 15px;
