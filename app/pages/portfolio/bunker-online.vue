@@ -617,6 +617,68 @@
           </div>
         </template>
       </TheInfoBlock>
+      <TheInfoBlock>
+        <template #title>07 / Game Design</template>
+        <template #default>
+          <div class="gameDesign">
+            <h3 class="gameDesign__title mainTitle fz82">
+              Не просто адаптировали правила. Расширили возможности игры.
+            </h3>
+            <p class="gameDesign__description descriptionP">
+              Помимо переноса существующих механик в цифровую среду команда разрабатывала новые возможности. Например,
+              механика событий позволяет игрокам самостоятельно инициировать события внутри игровой сессии и влиять на
+              её развитие.
+            </p>
+            <div class="imgs-gameDesign">
+              <div class="imgs-gameDesign__column">
+                <AppInnerImage
+                  class="minPadding"
+                  :img-src="`/img/portfolio/bunkerOnline/in/7.1.png`"
+                  background-color="#000"
+                  :width="546"
+                  :height="262"
+                />
+                <AppInnerImage
+                  :img-src="`/img/portfolio/bunkerOnline/in/7.2.png`"
+                  background-color="#000"
+                  :width="536"
+                  :height="106"
+                />
+              </div>
+              <AppInnerImage
+                class="minPadding"
+                :img-src="`/img/portfolio/bunkerOnline/in/7.3.png`"
+                background-color="#000"
+                :width="814"
+                :height="504"
+              />
+            </div>
+            <div class="steps-gameDesign">
+              <div class="steps-gameDesign__block">
+                <hr class="hr" />
+                <div class="steps-gameDesign__num numeric fz14">01</div>
+                <div class="steps-gameDesign__name">Игрок</div>
+                <div class="steps-gameDesign__arrow">
+                  <StepArrow />
+                </div>
+              </div>
+              <div class="steps-gameDesign__block">
+                <hr class="hr" />
+                <div class="steps-gameDesign__num numeric fz14">02</div>
+                <div class="steps-gameDesign__name">Инициирование события</div>
+                <div class="steps-gameDesign__arrow">
+                  <StepArrow />
+                </div>
+              </div>
+              <div class="steps-gameDesign__block">
+                <hr class="hr" />
+                <div class="steps-gameDesign__num numeric fz14">03</div>
+                <div class="steps-gameDesign__name">Событие внутри игровой сессии</div>
+              </div>
+            </div>
+          </div>
+        </template>
+      </TheInfoBlock>
     </div>
   </NuxtLayout>
 </template>
@@ -653,6 +715,25 @@
       }
       @media (max-width: $mobileSmall) {
         font-size: 27px;
+      }
+    }
+    &.fz82 {
+      font-weight: 600;
+      font-size: 82px;
+      line-height: 105%;
+      letter-spacing: -0.04em;
+
+      @media (max-width: $pc) {
+        font-size: 62px;
+      }
+      @media (max-width: $tablet) {
+        font-size: 46px;
+      }
+      @media (max-width: $mobile) {
+        font-size: 41px;
+      }
+      @media (max-width: $mobileSmall) {
+        font-size: 36px;
       }
     }
   }
@@ -1735,6 +1816,129 @@
       }
       &._tablet {
         @media (min-width: $tablet) {
+          display: none;
+        }
+      }
+    }
+  }
+
+  .gameDesign {
+    &__title {
+      display: inline-block;
+      max-width: 1320px;
+      margin-bottom: 30px;
+
+      @media (max-width: $tablet) {
+        margin-bottom: 20px;
+      }
+    }
+    &__description {
+      display: inline-block;
+      max-width: 850px;
+      margin-left: 30%;
+
+      @media (max-width: $tablet) {
+        margin-left: 20%;
+      }
+      @media (max-width: $mobile) {
+        margin-left: 0;
+      }
+    }
+
+    .imgs-gameDesign {
+      display: grid;
+      grid-template-columns: 40.7fr 59fr;
+      gap: 20px;
+      margin-top: 94px;
+
+      @media (max-width: $pc) {
+        margin-top: 55px;
+      }
+      @media (max-width: $tablet) {
+        margin-top: 25px;
+        display: flex;
+        flex-direction: column-reverse;
+      }
+      @media (max-width: $mobile) {
+        margin-top: 20px;
+      }
+
+      &__column {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+    }
+
+    .steps-gameDesign {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 18px;
+      margin-top: 50px;
+
+      @media (max-width: $tablet) {
+        margin-top: 25px;
+        grid-template-columns: 1fr;
+        gap: 7px;
+      }
+      @media (max-width: $mobile) {
+        margin-top: 20px;
+      }
+
+      &__block {
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        padding-top: 13px;
+
+        @media (max-width: $tablet) {
+          flex-direction: row;
+          gap: 20px;
+        }
+      }
+
+      hr {
+        position: absolute;
+        top: 0;
+        left: 0;
+        margin: 0 0 13px 0;
+      }
+
+      &__num {
+        margin-bottom: 9px;
+      }
+
+      &__name {
+        font-weight: 600;
+        font-size: 25px;
+        line-height: 108%;
+        letter-spacing: -0.04em;
+        color: #f0f0f0;
+
+        @media (max-width: $pc) {
+          font-size: 21px;
+        }
+        @media (max-width: $tablet) {
+          font-size: 17px;
+        }
+        @media (max-width: $mobile) {
+          font-size: 16px;
+        }
+      }
+
+      &__arrow {
+        pointer-events: none;
+        position: absolute;
+        right: 0;
+        top: 13px;
+        width: 5px;
+        opacity: 0.6;
+
+        svg {
+          width: 100%;
+        }
+
+        @media (max-width: $mobile) {
           display: none;
         }
       }

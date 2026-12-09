@@ -158,6 +158,10 @@
       padding: 15px;
     }
 
+    &.minPadding {
+      padding: 18px 22px;
+    }
+
     .mainImg {
       display: block;
       width: 100%;
