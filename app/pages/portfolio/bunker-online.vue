@@ -679,6 +679,61 @@
           </div>
         </template>
       </TheInfoBlock>
+      <TheInfoBlock>
+        <template #title>08 / User Generated Content</template>
+        <template #default>
+          <div class="userPacks">
+            <div class="userPacks__top">
+              <h3 class="userPacks__title mainTitle">Дали игрокам возможность создавать собственные сценарии</h3>
+              <p class="userPacks__description descriptionP">
+                Мы разработали систему кастомизации: пользователи создают собственные паки, добавляют характеристики и
+                используют индивидуальный контент в игровых сессиях.
+              </p>
+            </div>
+            <div class="imgs-userPacks">
+              <div class="imgs-userPacks__column">
+                <span class="imgs-userPacks__title numeric fz14">СОЗДАНИЕ КОНТЕНТА</span>
+                <AppInnerImage
+                  class="minPadding"
+                  :img-src="`/img/portfolio/bunkerOnline/in/8.1.png`"
+                  img-src-wrapper="/img/portfolio/bunkerOnline/in/wrapperClassic.jpg"
+                  background-color="transparent"
+                  :width="833"
+                  :height="409"
+                  :wrapper-crop="{
+                    top: 127,
+                    left: 201,
+                    width: 1144,
+                    height: 1291,
+                  }"
+                />
+              </div>
+              <div class="imgs-userPacks__column">
+                <span class="imgs-userPacks__title numeric fz14">ПРИМЕНЕНИЕ В ИГРЕ</span>
+                <AppInnerImage
+                  :img-src="`/img/portfolio/bunkerOnline/in/8.2.png`"
+                  img-src-wrapper="/img/portfolio/bunkerOnline/in/wrapperClassic.jpg"
+                  background-color="transparent"
+                  :width="428"
+                  :height="259"
+                  :wrapper-crop="{
+                    top: 705,
+                    left: 306,
+                    width: 1144,
+                    height: 1291,
+                  }"
+                />
+              </div>
+            </div>
+            <ul class="list-userPacks list">
+              <li class="list__item">Кастомные игры и собственные паки</li>
+              <li class="list__item">Свои характеристики и изображения</li>
+              <li class="list__item">Озвучивание текста</li>
+              <li class="list__item">Использование паков в игровых сессиях</li>
+            </ul>
+          </div>
+        </template>
+      </TheInfoBlock>
     </div>
   </NuxtLayout>
 </template>
@@ -1941,6 +1996,82 @@
         @media (max-width: $mobile) {
           display: none;
         }
+      }
+    }
+  }
+
+  .userPacks {
+    &__top {
+      display: grid;
+      grid-template-columns: 63fr 35fr;
+      gap: 35px;
+      margin-bottom: 140px;
+
+      @media (max-width: $pc) {
+        gap: 30px;
+        margin-bottom: 100px;
+      }
+      @media (max-width: $tablet) {
+        gap: 25px;
+        margin-bottom: 25px;
+      }
+      @media (max-width: $mobile) {
+        gap: 20px;
+        margin-bottom: 20px;
+        grid-template-columns: 1fr;
+      }
+    }
+
+    &__title {
+    }
+
+    &__description {
+    }
+
+    .imgs-userPacks {
+      display: grid;
+      grid-template-columns: 60fr 38fr;
+      align-items: inherit;
+      gap: 53px;
+
+      @media (max-width: $tablet) {
+        grid-template-columns: 1fr;
+        gap: 25px;
+      }
+      @media (max-width: $mobile) {
+        gap: 20px;
+      }
+
+      &__column {
+        display: flex;
+        flex-direction: column;
+
+        &:nth-child(2) {
+          .innerImage {
+            height: 100%;
+            @media (max-width: $tablet) {
+              height: auto;
+            }
+          }
+        }
+      }
+
+      &__title {
+        margin-bottom: 22px;
+
+        @media (max-width: $tablet) {
+          margin-bottom: 12px;
+        }
+        @media (max-width: $mobile) {
+          margin-bottom: 10px;
+        }
+      }
+    }
+
+    .list-userPacks {
+      margin-top: 25px;
+      @media (max-width: $tablet) {
+        margin-top: 20px;
       }
     }
   }
