@@ -510,6 +510,37 @@
               </div>
             </div>
           </div>
+          <div class="scriptManagement">
+            <hr class="hr" />
+            <h3 class="scriptManagement__globalTitle numeric fz14">02 / УПРАВЛЕНИЕ</h3>
+            <h4 class="scriptManagement__title mainTitle fz55">Управление игровым сценарием</h4>
+            <p class="scriptManagement__description descriptionP">
+              Ведущий получает инструменты для динамического управления ходом игры.
+            </p>
+            <div class="scriptManagement__row">
+              <AppInnerImage
+                :img-src="`/img/portfolio/bunkerOnline/in/6.2.png`"
+                img-src-wrapper="/img/portfolio/bunkerOnline/in/wrapper3.png"
+                :width="842"
+                :height="445"
+                :wrapper-crop="{
+                  top: 25,
+                  left: 138,
+                  width: 1096,
+                  height: 539,
+                }"
+              />
+              <ul class="scriptManagement__list list _mobile">
+                <li class="list__item">Изменение характеристик игроков и бункера</li>
+                <li class="list__item">Передача характеристик по кругу</li>
+                <li class="list__item">Кража характеристик</li>
+                <li class="list__item">Удаление, очистка и перенос инвентаря</li>
+                <li class="list__item">Броски кубика</li>
+                <li class="list__item">Передача прав ведущего</li>
+                <li class="list__item">Исключение участников</li>
+              </ul>
+            </div>
+          </div>
         </template>
       </TheInfoBlock>
     </div>
@@ -1535,6 +1566,45 @@
 
         margin-top: 20px;
       }
+    }
+  }
+  .scriptManagement {
+    &__globalTitle {
+      margin-bottom: 15px;
+      @media (max-width: $mobile) {
+        margin-bottom: 10px;
+      }
+    }
+
+    &__title {
+      margin-bottom: 23px !important;
+      @media (max-width: $mobile) {
+        margin-bottom: 20px !important;
+      }
+    }
+
+    &__description {
+      margin-bottom: 20px;
+    }
+
+    &__row {
+      display: grid;
+      grid-template-columns: 63.5fr 35fr;
+      gap: 110px;
+
+      @media (max-width: $pc) {
+        gap: 60px;
+      }
+      @media (max-width: $tablet) {
+        gap: 25px;
+      }
+      @media (max-width: $mobile) {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+    }
+
+    &__list {
     }
   }
 </style>
