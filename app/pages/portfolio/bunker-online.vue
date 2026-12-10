@@ -937,6 +937,44 @@
           </div>
         </template>
       </TheInfoBlock>
+      <TheInfoBlock>
+        <template #title>11 / Player Profile</template>
+        <template #default>
+          <div class="profile">
+            <div class="top-profile">
+              <h3 class="top-profile__title mainTitle">Персональное пространство каждого игрока</h3>
+              <p class="top-profile__description descriptionP">
+                Личный кабинет объединяет управление аккаунтом, персонализацию, игровую статистику и доступ к
+                возможностям платформы.
+              </p>
+            </div>
+            <div class="content-profile">
+              <div class="content-profile__list list">
+                <div class="list__item">Управление профилем и изображениями</div>
+                <div class="list__item">Информация о пользователе</div>
+                <div class="list__item">Статистика игр и система ролей</div>
+                <div class="list__item">Выбор игровых паков</div>
+                <div class="list__item">Настройки пароля и почты</div>
+                <div class="list__item">Доступ к подпискам</div>
+              </div>
+              <AppInnerImage
+                img-src="/img/portfolio/bunkerOnline/in/11.png"
+                img-src-wrapper="/img/portfolio/bunkerOnline/in/wrapper3.png"
+                background-color="transparent"
+                :width="848"
+                :height="500"
+                type="cropDown"
+                :wrapper-crop="{
+                  top: 459,
+                  left: 0,
+                  width: 1458,
+                  height: 1314,
+                }"
+              />
+            </div>
+          </div>
+        </template>
+      </TheInfoBlock>
     </div>
   </NuxtLayout>
 </template>
@@ -2631,6 +2669,64 @@
         @media (max-width: $mobile) {
           gap: 20px;
         }
+      }
+    }
+  }
+
+  .profile {
+    .top-profile {
+      display: grid;
+      grid-template-columns: 1.6fr 1fr;
+      justify-content: space-between;
+      gap: 75px;
+      margin-bottom: 64px;
+
+      @media (max-width: $pc) {
+        gap: 45px;
+        margin-bottom: 40px;
+      }
+      @media (max-width: $tablet) {
+        gap: 25px;
+        grid-template-columns: 1fr 1fr;
+        margin-bottom: 25px;
+      }
+      @media (max-width: $mobile) {
+        gap: 20px;
+        margin-bottom: 20px;
+        grid-template-columns: 1fr;
+      }
+
+      &__title {
+        margin-top: 0 !important;
+
+        @media (max-width: $mobile) {
+          margin-top: -40px !important;
+        }
+      }
+
+      &__description {
+      }
+    }
+
+    .content-profile {
+      display: grid;
+      grid-template-columns: 1fr 1.7fr;
+      gap: 90px;
+
+      @media (max-width: $pc) {
+        gap: 55px;
+      }
+      @media (max-width: $tablet) {
+        display: flex;
+        flex-direction: row-reverse;
+        gap: 25px;
+      }
+      @media (max-width: $mobile) {
+        flex-direction: column-reverse;
+        gap: 20px;
+      }
+
+      &__list {
       }
     }
   }
