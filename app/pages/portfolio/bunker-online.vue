@@ -877,6 +877,66 @@
           </div>
         </template>
       </TheInfoBlock>
+      <TheInfoBlock>
+        <template #title>10 / Engagement & Competition</template>
+        <template #default>
+          <div class="competition">
+            <div class="top-competition">
+              <h3 class="top-competition__title mainTitle">Создали пространство для конкуренции игроков</h3>
+              <p class="top-competition__description descriptionP">
+                Для формирования соревновательного интереса и мотивации возвращаться в игру была разработана рейтинговая
+                система с таблицами лидеров, сезонными и ежемесячными рейтингами.
+              </p>
+            </div>
+            <div class="imgs-competition">
+              <h4 class="imgs-competition__title numeric fz14">ТАБЛИЦА ЛИДЕРОВ</h4>
+              <div class="imgs-competition__content">
+                <AppInnerImage
+                  :img-src="`/img/portfolio/bunkerOnline/in/10.1.png`"
+                  img-src-wrapper="/img/portfolio/bunkerOnline/in/wrapper2.png"
+                  background-color="transparent"
+                  :width="832"
+                  :height="411"
+                  :wrapper-crop="{
+                    top: 459,
+                    left: 0,
+                    width: 1458,
+                    height: 1314,
+                  }"
+                />
+                <div class="imgs-competition__column">
+                  <AppInnerImage
+                    :img-src="`/img/portfolio/bunkerOnline/in/10.2.png`"
+                    img-src-wrapper="/img/portfolio/bunkerOnline/in/wrapper2.png"
+                    background-color="transparent"
+                    :width="496"
+                    :height="108"
+                    :wrapper-crop="{
+                      top: 459,
+                      left: 0,
+                      width: 1458,
+                      height: 1314,
+                    }"
+                  />
+                  <AppInnerImage
+                    :img-src="`/img/portfolio/bunkerOnline/in/10.3.png`"
+                    img-src-wrapper="/img/portfolio/bunkerOnline/in/wrapper2.png"
+                    background-color="transparent"
+                    :width="487"
+                    :height="248"
+                    :wrapper-crop="{
+                      top: 459,
+                      left: 0,
+                      width: 1458,
+                      height: 1314,
+                    }"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </template>
+      </TheInfoBlock>
     </div>
   </NuxtLayout>
 </template>
@@ -2496,6 +2556,81 @@
       &__title {
       }
       &__description {
+      }
+    }
+  }
+
+  .competition {
+    .top-competition {
+      display: grid;
+      grid-template-columns: 63.4fr 33fr;
+      justify-content: space-between;
+      gap: 75px;
+      margin-bottom: 64px;
+
+      @media (max-width: $pc) {
+        gap: 45px;
+        margin-bottom: 40px;
+      }
+      @media (max-width: $tablet) {
+        gap: 25px;
+        margin-bottom: 25px;
+      }
+      @media (max-width: $mobile) {
+        gap: 20px;
+        margin-bottom: 20px;
+        grid-template-columns: 1fr;
+      }
+
+      &__title {
+        margin-top: 0 !important;
+
+        @media (max-width: $mobile) {
+          margin-top: -40px !important;
+        }
+      }
+
+      &__description {
+        text-wrap: balance;
+      }
+    }
+
+    .imgs-competition {
+      &__title {
+        margin-bottom: 20px;
+      }
+
+      &__content {
+        display: grid;
+        grid-template-columns: 64.7fr 38fr;
+        gap: 35px;
+
+        @media (max-width: $pc) {
+          gap: 30px;
+        }
+        @media (max-width: $tablet) {
+          grid-template-columns: 1fr;
+          gap: 25px;
+        }
+        @media (max-width: $mobile) {
+          gap: 20px;
+        }
+      }
+
+      &__column {
+        display: flex;
+        flex-direction: column;
+        gap: 35px;
+
+        @media (max-width: $pc) {
+          gap: 30px;
+        }
+        @media (max-width: $tablet) {
+          gap: 25px;
+        }
+        @media (max-width: $mobile) {
+          gap: 20px;
+        }
       }
     }
   }
