@@ -734,6 +734,149 @@
           </div>
         </template>
       </TheInfoBlock>
+      <TheInfoBlock>
+        <template #title>09 / Monetization & Game Economy</template>
+        <template #default>
+          <div class="economics">
+            <div class="top-economics">
+              <h3 class="top-economics__title mainTitle fz82 prettyLinear">
+                Создали полноценную инфраструктуру монетизации
+              </h3>
+              <p class="top-economics__description descriptionP prettyLinear">
+                Для развития коммерческой составляющей продукта команда спроектировала и реализовала внутриигровую
+                экономику, объединяющую магазин, подписки, виртуальную валюту, платный функционал и взаимодействие между
+                игроками.
+              </p>
+            </div>
+            <div class="economics__content">
+              <div class="store-economics">
+                <hr class="hr" />
+                <h3 class="store-economics__globalTitle numeric fz14 globalTitleMargin">01 / МАГАЗИН</h3>
+                <h4 class="store-economics__title mainTitle fz48">Внутриигровой магазин</h4>
+                <AppInnerImage
+                  :img-src="`/img/portfolio/bunkerOnline/in/9.1.png`"
+                  img-src-wrapper="/img/portfolio/bunkerOnline/in/wrapperClassic.jpg"
+                  background-color="transparent"
+                  :width="1202"
+                  :height="595"
+                  :wrapper-crop="{
+                    top: 1044,
+                    left: 99,
+                    width: 1661,
+                    height: 1874,
+                  }"
+                />
+              </div>
+              <div class="currency">
+                <hr class="hr" />
+                <h3 class="currency__globalTitle numeric fz14 globalTitleMargin">02 / ВАЛЮТА</h3>
+                <h4 class="currency__title mainTitle fz48">Внутриигровая валюта</h4>
+                <p class="currency__description descriptionP">Собственная виртуальная валюта платформы.</p>
+                <div class="currency__imgs">
+                  <AppInnerImage
+                    :img-src="`/img/portfolio/bunkerOnline/in/9.2.1.png`"
+                    img-src-wrapper="/img/portfolio/bunkerOnline/in/wrapperClassic.jpg"
+                    background-color="transparent"
+                    :width="248"
+                    :height="194"
+                    :wrapper-crop="{
+                      top: 1044,
+                      left: 99,
+                      width: 1661,
+                      height: 1874,
+                    }"
+                  />
+                  <AppInnerImage
+                    :img-src="`/img/portfolio/bunkerOnline/in/9.2.2.png`"
+                    img-src-wrapper="/img/portfolio/bunkerOnline/in/wrapperClassic.jpg"
+                    background-color="transparent"
+                    :width="311"
+                    :height="242"
+                    class="minPadding"
+                    :wrapper-crop="{
+                      top: 1044,
+                      left: 99,
+                      width: 1661,
+                      height: 1874,
+                    }"
+                  />
+                </div>
+              </div>
+              <div class="subscription">
+                <hr class="hr" />
+                <h3 class="subscription__globalTitle numeric fz14 globalTitleMargin">03 / ПОДПИСКИ</h3>
+                <h4 class="subscription__title mainTitle fz48">Система подписок</h4>
+                <AppInnerImage
+                  :img-src="`/img/portfolio/bunkerOnline/in/9.3.png`"
+                  img-src-wrapper="/img/portfolio/bunkerOnline/in/wrapperClassic.jpg"
+                  background-color="transparent"
+                  :width="552"
+                  :height="509"
+                  :wrapper-crop="{
+                    top: 1044,
+                    left: 99,
+                    width: 1661,
+                    height: 1874,
+                  }"
+                />
+              </div>
+
+              <div class="gift">
+                <hr class="hr" />
+                <h3 class="gift__globalTitle numeric fz14 globalTitleMargin">04 / ПОДАРКИ</h3>
+                <div class="gift__content">
+                  <div class="gift__texts">
+                    <h4 class="gift__title mainTitle fz48">Подарки между игроками</h4>
+                    <p class="gift__description descriptionP">
+                      Пользователи могут дарить внутриигровые предметы другим игрокам, расширяя возможности социального
+                      взаимодействия внутри платформы.
+                    </p>
+                  </div>
+                  <div class="gift__imgs">
+                    <AppInnerImage
+                      :img-src="`/img/portfolio/bunkerOnline/in/9.4.png`"
+                      img-src-wrapper="/img/portfolio/bunkerOnline/in/wrapperClassic.jpg"
+                      background-color="transparent"
+                      :width="445"
+                      :height="295"
+                      :wrapper-crop="{
+                        top: 1044,
+                        left: 99,
+                        width: 1661,
+                        height: 1874,
+                      }"
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="history">
+                <div class="history__texts">
+                  <hr class="hr" />
+                  <h3 class="history__globalTitle numeric fz14 globalTitleMargin">05 / УЧЁТ</h3>
+                  <h4 class="history__title mainTitle fz48">История покупок</h4>
+                  <p class="history__description descriptionP">Покупки пользователя доступны в отдельной истории.</p>
+                </div>
+                <div class="history__imgs">
+                  <AppInnerImage
+                    :img-src="`/img/portfolio/bunkerOnline/in/9.5.png`"
+                    img-src-wrapper="/img/portfolio/bunkerOnline/in/wrapperClassic.jpg"
+                    background-color="transparent"
+                    :width="841"
+                    :height="270"
+                    type="cropDown"
+                    :wrapper-crop="{
+                      top: 1044,
+                      left: 99,
+                      width: 1661,
+                      height: 1874,
+                    }"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </template>
+      </TheInfoBlock>
     </div>
   </NuxtLayout>
 </template>
@@ -752,6 +895,29 @@
 
     @include adaptiveValue("font-size", 70, 35);
 
+    &.fz48 {
+      font-weight: 600;
+      font-size: 48px;
+      line-height: 106%;
+      letter-spacing: -0.04em;
+      margin-bottom: 30px;
+      margin-top: 0;
+
+      @media (max-width: $pc) {
+        font-size: 42px;
+      }
+      @media (max-width: $tablet) {
+        margin-bottom: 25px;
+        font-size: 32px;
+      }
+      @media (max-width: $mobile) {
+        margin-bottom: 20px;
+        font-size: 29px;
+      }
+      @media (max-width: $mobileSmall) {
+        font-size: 27px;
+      }
+    }
     &.fz55 {
       font-weight: 600;
       font-size: 55px;
@@ -791,6 +957,16 @@
         font-size: 36px;
       }
     }
+
+    &.prettyLinear {
+      display: inline-block;
+      max-width: 1320px;
+      margin-bottom: 30px;
+
+      @media (max-width: $tablet) {
+        margin-bottom: 20px;
+      }
+    }
   }
   .descriptionP {
     font-size: 24px;
@@ -808,6 +984,19 @@
     }
     @media (max-width: $mobileSmall) {
       font-size: 16px;
+    }
+
+    &.prettyLinear {
+      display: inline-block;
+      max-width: 850px;
+      margin-left: 30%;
+
+      @media (max-width: $tablet) {
+        margin-left: 20%;
+      }
+      @media (max-width: $mobile) {
+        margin-left: 0;
+      }
     }
   }
   .list {
@@ -843,6 +1032,12 @@
       @media (max-width: $mobileSmall) {
         font-size: 15px;
       }
+    }
+  }
+  .globalTitleMargin {
+    margin-bottom: 25px;
+    @media (max-width: $tablet) {
+      margin-bottom: 20px;
     }
   }
 
@@ -2072,6 +2267,235 @@
       margin-top: 25px;
       @media (max-width: $tablet) {
         margin-top: 20px;
+      }
+    }
+  }
+
+  .economics {
+    &__content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: self-start;
+
+      gap: 85px;
+      @media (max-width: $pc) {
+        gap: 55px;
+      }
+      @media (max-width: $tablet) {
+        gap: 25px;
+      }
+      @media (max-width: $mobile) {
+        gap: 20px;
+      }
+    }
+
+    .top-economics {
+      margin-bottom: 65px;
+
+      @media (max-width: $pc) {
+        margin-bottom: 45px;
+      }
+      @media (max-width: $tablet) {
+        margin-bottom: 25px;
+      }
+      @media (max-width: $mobile) {
+        margin-bottom: 20px;
+      }
+
+      &__title {
+      }
+
+      &__description {
+      }
+    }
+
+    .store-economics {
+      flex: 1 1 100%;
+      margin-bottom: 80px;
+      @media (max-width: $pc) {
+        margin-bottom: 55px;
+      }
+      @media (max-width: $tablet) {
+        margin-bottom: 0;
+      }
+      @media (max-width: $mobile) {
+        flex: 0 0 100%;
+      }
+
+      &__globalTitle {
+      }
+
+      &__title {
+      }
+    }
+    .currency {
+      flex: 1 1 45%;
+      @media (max-width: $mobile) {
+        flex: 1 1 auto;
+      }
+      @media (max-width: $mobile) {
+        flex: 0 0 100%;
+      }
+
+      &__title {
+        max-width: 500px;
+      }
+
+      &__description {
+        max-width: 500px;
+        margin-bottom: 60px;
+
+        @media (max-width: $pc) {
+          margin-bottom: 40px;
+        }
+        @media (max-width: $tablet) {
+          margin-bottom: 25px;
+        }
+        @media (max-width: $mobile) {
+          margin-bottom: 20px;
+        }
+      }
+
+      &__imgs {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        @media (max-width: $mobile) {
+          flex-direction: row;
+        }
+
+        .innerImage {
+          &:nth-child(1) {
+            width: 100%;
+            & :deep(.mainImg) {
+              max-width: 248px;
+
+              @media (max-width: $tablet) {
+                max-width: 132px;
+              }
+              @media (max-width: $mobile) {
+                max-width: none;
+              }
+            }
+          }
+
+          &:nth-child(2) {
+            width: 100%;
+            & :deep(.mainImg) {
+              max-width: 311px;
+
+              @media (max-width: $tablet) {
+                max-width: 165px;
+              }
+              @media (max-width: $mobile) {
+                max-width: none;
+              }
+            }
+          }
+        }
+      }
+    }
+    .subscription {
+      flex: 1 1 45%;
+      margin-top: auto;
+
+      @media (max-width: $tablet) {
+        margin-top: 0;
+      }
+      @media (max-width: $mobile) {
+        flex: 0 0 100%;
+      }
+    }
+
+    .gift {
+      flex: 1 1 100%;
+
+      @media (max-width: $tablet) {
+        flex: 0 1 45%;
+      }
+      @media (max-width: $mobile) {
+        flex: 0 0 100%;
+      }
+
+      .hr {
+        margin-top: 0;
+      }
+
+      &__globalTitle {
+      }
+
+      &__content {
+        display: grid;
+        grid-template-columns: 50fr 47fr;
+        gap: 80px;
+
+        @media (max-width: $pc) {
+          gap: 55px;
+        }
+        @media (max-width: $tablet) {
+          grid-template-columns: 1fr;
+          gap: 25px;
+        }
+        @media (max-width: $mobile) {
+          gap: 20px;
+        }
+      }
+
+      &__texts {
+      }
+
+      &__title {
+      }
+
+      &__description {
+        max-width: 495px;
+      }
+
+      &__imgs {
+        .innerImage {
+          width: 100%;
+        }
+
+        :deep(.mainImg) {
+          max-width: 445px;
+        }
+      }
+    }
+    .history {
+      flex: 1 1 100%;
+      display: grid;
+      grid-template-columns: 35fr 64fr;
+      gap: 90px;
+
+      @media (max-width: $pc) {
+        gap: 55px;
+      }
+      @media (max-width: $tablet) {
+        flex: 0 1 45%;
+        grid-template-columns: 1fr;
+        gap: 25px;
+      }
+      @media (max-width: $mobile) {
+        flex: 0 0 100%;
+        gap: 20px;
+      }
+
+      .hr {
+        margin-top: 0;
+      }
+
+      &__texts {
+      }
+      &__imgs {
+      }
+
+      &__globalTitle {
+      }
+      &__title {
+      }
+      &__description {
       }
     }
   }

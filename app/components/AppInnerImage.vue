@@ -158,10 +158,6 @@
       padding: 15px;
     }
 
-    &.minPadding {
-      padding: 18px 22px;
-    }
-
     .mainImg {
       display: block;
       width: 100%;
@@ -188,6 +184,18 @@
       }
       @media (max-width: $mobileSmall) {
         filter: drop-shadow(4px 4px 8px #000000);
+      }
+    }
+
+    &.minPadding {
+      padding: 18px 22px;
+
+      .mainImg {
+        @media (any-hover: hover) {
+          &:hover {
+            scale: 1.05;
+          }
+        }
       }
     }
 
