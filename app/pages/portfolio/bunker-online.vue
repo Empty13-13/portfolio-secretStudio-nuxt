@@ -1403,6 +1403,79 @@
           </div>
         </template>
       </TheInfoBlock>
+      <TheInfoBlock>
+        <template #title>16 / Product Evolution</template>
+        <template #default>
+          <div class="evolution mainBlockFlex">
+            <div class="top-evolution">
+              <h3 class="top-evolution__title mainTitle">Не просто разработали. Продолжаем развивать.</h3>
+              <p class="top-evolution__description descriptionP">
+                Работа над Bunker Online не ограничивалась запуском. Команда расширяла игровые возможности,
+                совершенствовала пользовательские сценарии, реализовывала коммерческие механики и оптимизировала
+                техническую составляющую платформы.
+              </p>
+            </div>
+            <div class="info-evolution">
+              <h4 class="info-evolution__title numeric fz14">НАПРАВЛЕНИЯ РАЗВИТИЯ / НЕ ХРОНОЛОГИЯ РЕЛИЗОВ</h4>
+              <div class="info-evolution__row">
+                <ul class="texts-info-evolution">
+                  <li class="texts-info-evolution__item">
+                    <span class="texts-info-evolution__num numeric">01</span>
+                    <p class="texts-info-evolution__text">Формирование концепции</p>
+                  </li>
+                  <li class="texts-info-evolution__item">
+                    <span class="texts-info-evolution__num numeric">02</span>
+                    <p class="texts-info-evolution__text">Создание игрового ядра</p>
+                  </li>
+                  <li class="texts-info-evolution__item">
+                    <span class="texts-info-evolution__num numeric">03</span>
+                    <p class="texts-info-evolution__text">Расширение пользовательских возможностей</p>
+                  </li>
+                  <li class="texts-info-evolution__item">
+                    <span class="texts-info-evolution__num numeric">04</span>
+                    <p class="texts-info-evolution__text">Развитие внутриигровой экономики</p>
+                  </li>
+                  <li class="texts-info-evolution__item">
+                    <span class="texts-info-evolution__num numeric">05</span>
+                    <p class="texts-info-evolution__text">Развитие платформенной инфраструктуры</p>
+                  </li>
+                </ul>
+                <div class="imgs-info-evolution">
+                  <AppInnerImage
+                    img-src="/img/portfolio/bunkerOnline/in/16.1.png"
+                    img-src-wrapper="/img/portfolio/bunkerOnline/in/wrapper3.png"
+                    background-color="transparent"
+                    class="minPadding"
+                    :width="347"
+                    :height="209"
+                    :wrapper-crop="{
+                      top: 25,
+                      left: 138,
+                      width: 1096,
+                      height: 539,
+                    }"
+                  />
+                  <AppInnerImage
+                    img-src="/img/portfolio/bunkerOnline/in/16.2.png"
+                    img-src-wrapper="/img/portfolio/bunkerOnline/in/wrapper3.png"
+                    background-color="transparent"
+                    class="minPadding"
+                    :width="281"
+                    :height="230"
+                    type="cropDown"
+                    :wrapper-crop="{
+                      top: 0,
+                      left: 138,
+                      width: 1096,
+                      height: 700,
+                    }"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </template>
+      </TheInfoBlock>
     </div>
   </NuxtLayout>
 </template>
@@ -3457,6 +3530,157 @@
         }
         @media (max-width: $mobile) {
           margin-top: 20px;
+        }
+      }
+    }
+  }
+
+  .evolution {
+    .top-evolution {
+      display: grid;
+      grid-template-columns: 1.7fr 1fr;
+      gap: 80px;
+
+      @media (max-width: $pc) {
+        gap: 45px;
+      }
+      @media (max-width: $tablet) {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+      }
+      @media (max-width: $mobile) {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      &__title {
+        margin-top: 0 !important;
+
+        @media (max-width: $mobile) {
+          margin-top: -40px !important;
+        }
+      }
+    }
+
+    .info-evolution {
+      &__title {
+        margin-bottom: 25px;
+
+        @media (max-width: $mobile) {
+          margin-bottom: 15px;
+        }
+      }
+
+      &__row {
+        display: grid;
+        grid-template-columns: 1.3fr 1fr;
+        gap: 90px;
+
+        @media (max-width: $pc) {
+          gap: 50px;
+        }
+        @media (max-width: $tablet) {
+          grid-template-columns: 1fr 1fr;
+          gap: 25px;
+        }
+        @media (max-width: $mobile) {
+          grid-template-columns: 1fr;
+          gap: 20px;
+        }
+      }
+    }
+
+    .texts-info-evolution {
+      &__item {
+        padding: 13px 0;
+        position: relative;
+        display: flex;
+        align-items: center;
+        gap: 60px;
+
+        @media (max-width: $pc) {
+          gap: 40px;
+        }
+        @media (max-width: $tablet) {
+          gap: 25px;
+        }
+        @media (max-width: $mobile) {
+          gap: 20px;
+        }
+
+        &::before {
+          content: "";
+          position: absolute;
+          left: 0;
+          top: 0;
+          width: 100%;
+          height: 1px;
+          background-color: #363636;
+        }
+      }
+
+      &__num {
+        font-size: 34px;
+        line-height: 150%;
+        color: #878787;
+
+        @media (max-width: $pc) {
+          font-size: 25px;
+        }
+        @media (max-width: $tablet) {
+          font-size: 13px;
+        }
+        @media (max-width: $mobile) {
+          font-size: 12px;
+        }
+      }
+
+      &__text {
+        font-weight: 600;
+        font-size: 35px;
+        line-height: 106%;
+        letter-spacing: -0.04em;
+
+        @media (max-width: $pc) {
+          font-size: 28px;
+        }
+        @media (max-width: $tablet) {
+          font-size: 17px;
+        }
+        @media (max-width: $mobile) {
+          font-size: 16px;
+        }
+      }
+    }
+
+    .imgs-info-evolution {
+      display: flex;
+      flex-direction: column;
+      gap: 46px;
+
+      @media (max-width: $pc) {
+        gap: 35px;
+      }
+      @media (max-width: $tablet) {
+        gap: 25px;
+      }
+      @media (max-width: $mobile) {
+        gap: 20px;
+      }
+
+      .innerImage {
+        @media (min-width: $tablet) {
+          max-width: 460px;
+
+          &:nth-child(1) {
+            padding-left: 56px;
+            padding-right: 56px;
+          }
+          &:nth-child(2) {
+            margin-left: auto;
+            padding-left: 85px;
+            padding-right: 85px;
+          }
         }
       }
     }
