@@ -1278,6 +1278,81 @@
           </div>
         </template>
       </TheInfoBlock>
+      <TheInfoBlock>
+        <template #title>14 / Platform Infrastructure</template>
+        <template #default>
+          <div class="infrastructure mainBlockFlex">
+            <div class="top-infrastructure">
+              <h3 class="top-infrastructure__title mainTitle">Продумали продукт за пределами игрового процесса</h3>
+              <p class="top-infrastructure__description descriptionP">
+                Для поддержки и дальнейшего развития платформы были реализованы дополнительные системы управления
+                контентом, локализации и взаимодействия с пользователями.
+              </p>
+            </div>
+            <div class="imgs-infrastructure">
+              <AppInnerImage
+                img-src="/img/portfolio/bunkerOnline/in/14.1.png"
+                img-src-wrapper="/img/portfolio/bunkerOnline/in/wrapper3.png"
+                background-color="transparent"
+                :width="654"
+                :height="321"
+                class="minPadding"
+                :wrapper-crop="{
+                  top: 25,
+                  left: 138,
+                  width: 1096,
+                  height: 539,
+                }"
+              />
+              <div class="imgs-infrastructure__column">
+                <AppInnerImage
+                  img-src="/img/portfolio/bunkerOnline/in/14.2.png"
+                  img-src-wrapper="/img/portfolio/bunkerOnline/in/wrapper3.png"
+                  background-color="transparent"
+                  class="minPadding"
+                  type="cropDown"
+                  :width="620"
+                  :height="187"
+                  :wrapper-crop="{
+                    top: 25,
+                    left: 138,
+                    width: 1096,
+                    height: 539,
+                  }"
+                />
+                <AppInnerImage
+                  img-src="/img/portfolio/bunkerOnline/in/14.3.png"
+                  img-src-wrapper="/img/portfolio/bunkerOnline/in/wrapper3.png"
+                  background-color="transparent"
+                  :width="413"
+                  :height="125"
+                  class="minPadding"
+                  :wrapper-crop="{
+                    top: 25,
+                    left: 138,
+                    width: 1096,
+                    height: 539,
+                  }"
+                />
+              </div>
+            </div>
+            <div class="infos-infrastructure">
+              <hr class="hr" />
+              <ul class="list">
+                <li class="list__item">Локализация интерфейсов и оформления подписок</li>
+                <li class="list__item">Различные изображения для языковых версий</li>
+                <li class="list__item">Динамическая подгрузка статических страниц</li>
+                <li class="list__item">Публикация информации об обновлениях</li>
+              </ul>
+              <ul class="list">
+                <li class="list__item">Правила игры с автоматической навигацией</li>
+                <li class="list__item">Интерактивный тест на выживаемость бункера</li>
+                <li class="list__item">Случайные изображения на главной странице</li>
+              </ul>
+            </div>
+          </div>
+        </template>
+      </TheInfoBlock>
     </div>
   </NuxtLayout>
 </template>
@@ -3184,6 +3259,82 @@
 
       &__tags {
         display: inline;
+      }
+    }
+  }
+
+  .infrastructure {
+    .top-infrastructure {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 75px;
+
+      @media (max-width: $pc) {
+        gap: 45px;
+      }
+      @media (max-width: $tablet) {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+      }
+      @media (max-width: $mobile) {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      &__title {
+      }
+      &__description {
+      }
+    }
+
+    .imgs-infrastructure {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+
+      @media (max-width: $tablet) {
+        grid-template-columns: 1fr;
+        gap: 25px;
+      }
+      @media (max-width: $mobile) {
+        gap: 20px;
+      }
+
+      &__column {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+
+        @media (max-width: $tablet) {
+          gap: 25px;
+        }
+        @media (max-width: $mobile) {
+          gap: 20px;
+        }
+      }
+    }
+
+    .infos-infrastructure {
+      display: grid;
+      justify-content: space-between;
+      grid-template-columns: 1fr 1fr;
+      gap: 25px;
+      position: relative;
+      padding-top: 25px;
+
+      @media (max-width: $tablet) {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+      @media (max-width: $mobile) {
+        padding-top: 20px;
+      }
+
+      hr {
+        position: absolute;
+        left: 0;
+        top: 0;
+        margin: 0;
       }
     }
   }
