@@ -975,6 +975,66 @@
           </div>
         </template>
       </TheInfoBlock>
+      <TheInfoBlock>
+        <template #title>12 / Administration & Moderation</template>
+        <template #default>
+          <div class="administration">
+            <div class="top-administration">
+              <h3 class="top-administration__title mainTitle">Полный контроль над игровой платформой</h3>
+              <p class="top-administration__description descriptionP">
+                Помимо пользовательской части, команда разработала административные инструменты, позволяющие управлять
+                игровыми сессиями, модерировать пользователей и контролировать работу платформы.
+              </p>
+            </div>
+            <AppInnerImage
+              img-src="/img/portfolio/bunkerOnline/in/12.png"
+              img-src-wrapper="/img/portfolio/bunkerOnline/in/wrapper3.png"
+              background-color="transparent"
+              :width="1291"
+              :height="600"
+              type="cropDown"
+              :wrapper-crop="{
+                top: 0,
+                left: 138,
+                width: 1620,
+                height: 797,
+              }"
+            />
+            <div class="info-administration">
+              <div class="info-administration__block">
+                <hr class="hr" />
+                <h4 class="info-administration__name">Управление пользователями</h4>
+                <p class="info-administration__description">
+                  Редактирование информации об игроках, блокировки, система ролей и проверка по blacklist.
+                </p>
+              </div>
+              <div class="info-administration__block">
+                <hr class="hr" />
+                <h4 class="info-administration__name">Управление игровыми сессиями</h4>
+                <p class="info-administration__description">
+                  Закрытие любой игровой комнаты, открытие всех характеристик и административное управление игровым
+                  процессом.
+                </p>
+              </div>
+              <div class="info-administration__block">
+                <hr class="hr" />
+                <h4 class="info-administration__name">Коммуникация</h4>
+                <p class="info-administration__description">
+                  Сообщения всем участникам игры и персональные сообщения отдельным игрокам.
+                </p>
+              </div>
+              <div class="info-administration__block">
+                <hr class="hr" />
+                <h4 class="info-administration__name">Управление доступом</h4>
+                <p class="info-administration__description">
+                  Генерация ключей и разграничение пользовательских и административных возможностей.
+                </p>
+                <hr class="hr _last" />
+              </div>
+            </div>
+          </div>
+        </template>
+      </TheInfoBlock>
     </div>
   </NuxtLayout>
 </template>
@@ -2727,6 +2787,121 @@
       }
 
       &__list {
+      }
+    }
+  }
+
+  .administration {
+    display: flex;
+    flex-direction: column;
+    gap: 65px;
+
+    @media (max-width: $pc) {
+      gap: 45px;
+    }
+    @media (max-width: $tablet) {
+      gap: 25px;
+    }
+    @media (max-width: $mobile) {
+      gap: 20px;
+    }
+
+    .top-administration {
+      display: grid;
+      grid-template-columns: 1.85fr 1fr;
+      gap: 80px;
+
+      @media (max-width: $tablet) {
+        grid-template-columns: 1fr 1fr;
+      }
+      @media (max-width: $mobile) {
+        grid-template-columns: 1fr;
+      }
+
+      &__title {
+        margin-top: 0 !important;
+
+        @media (max-width: $mobile) {
+          margin-top: -40px !important;
+        }
+      }
+
+      &__description {
+      }
+    }
+
+    .info-administration {
+      display: flex;
+      flex-direction: column;
+      //gap: 10px;
+
+      &__block {
+        display: grid;
+        grid-template-columns: 34fr 64.8fr;
+        justify-content: space-between;
+        align-items: center;
+        gap: 40px;
+        position: relative;
+        padding: 15px 0;
+
+        @media (max-width: $pc) {
+          gap: 33px;
+        }
+        @media (max-width: $tablet) {
+          grid-template-columns: 1fr;
+          gap: 25px;
+        }
+        @media (max-width: $mobile) {
+          gap: 5px;
+        }
+
+        & > hr {
+          position: absolute;
+          left: 0;
+          top: 0;
+          margin: 0 !important;
+
+          &._last {
+            top: 100%;
+          }
+        }
+      }
+
+      &__name {
+        font-weight: 600;
+        font-size: 22px;
+        line-height: 105%;
+        letter-spacing: -0.04em;
+        color: #ececec;
+
+        @media (max-width: $pc) {
+          font-size: 20px;
+        }
+        @media (max-width: $tablet) {
+          font-size: 17px;
+        }
+        @media (max-width: $mobile) {
+          font-size: 16px;
+        }
+      }
+
+      &__description {
+        font-size: 20px;
+        line-height: 145%;
+        color: #b8b8b8;
+
+        @media (max-width: $pc) {
+          font-size: 18px;
+        }
+        @media (max-width: $tablet) {
+          font-size: 17px;
+        }
+        @media (max-width: $mobile) {
+          font-size: 16px;
+        }
+        @media (max-width: $mobileSmall) {
+          font-size: 15px;
+        }
       }
     }
   }
