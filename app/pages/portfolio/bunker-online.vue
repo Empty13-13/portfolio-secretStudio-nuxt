@@ -1353,6 +1353,56 @@
           </div>
         </template>
       </TheInfoBlock>
+      <TheInfoBlock>
+        <template #title>15 / Responsive Experience</template>
+        <template #default>
+          <div class="responsive">
+            <h3 class="responsive__title mainTitle fz82">Игровой опыт на разных устройствах</h3>
+            <div class="imgs-responsive">
+              <div class="imgs-responsive__block">
+                <AppInnerImage
+                  img-src="/img/portfolio/bunkerOnline/in/15.1.png"
+                  background-color="transparent"
+                  :without-background="true"
+                  :width="286"
+                  :height="620"
+                />
+                <span class="imgs-responsive__title numeric fz14">01 / Главная страница</span>
+              </div>
+              <div class="imgs-responsive__block">
+                <AppInnerImage
+                  img-src="/img/portfolio/bunkerOnline/in/15.2.png"
+                  background-color="transparent"
+                  :without-background="true"
+                  :width="286"
+                  :height="620"
+                />
+                <span class="imgs-responsive__title numeric fz14">02 / Игровая комната</span>
+              </div>
+              <div class="imgs-responsive__block">
+                <AppInnerImage
+                  img-src="/img/portfolio/bunkerOnline/in/15.3.png"
+                  background-color="transparent"
+                  :without-background="true"
+                  :width="286"
+                  :height="620"
+                />
+                <span class="imgs-responsive__title numeric fz14">03 / Страница входа</span>
+              </div>
+              <div class="imgs-responsive__block">
+                <AppInnerImage
+                  img-src="/img/portfolio/bunkerOnline/in/15.4.png"
+                  background-color="transparent"
+                  :without-background="true"
+                  :width="286"
+                  :height="620"
+                />
+                <span class="imgs-responsive__title numeric fz14">04 / Личный кабинет</span>
+              </div>
+            </div>
+          </div>
+        </template>
+      </TheInfoBlock>
     </div>
   </NuxtLayout>
 </template>
@@ -3335,6 +3385,79 @@
         left: 0;
         top: 0;
         margin: 0;
+      }
+    }
+  }
+
+  .responsive {
+    &__title {
+      margin-bottom: 110px;
+
+      @media (max-width: $pc) {
+        margin-bottom: 55px;
+      }
+      @media (max-width: $tablet) {
+        margin-bottom: 25px;
+      }
+      @media (max-width: $mobile) {
+        margin-bottom: 20px;
+      }
+    }
+
+    .imgs-responsive {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+      justify-content: space-between;
+      gap: 85px;
+
+      @media (max-width: $pc) {
+        gap: 40px;
+      }
+      @media (max-width: $tablet) {
+        gap: 25px;
+      }
+      @media (max-width: $mobile) {
+        grid-template-columns: 1fr 1fr;
+        gap: 80px;
+      }
+      @media (max-width: $mobile) {
+        gap: 40px;
+      }
+
+      &__block {
+      }
+
+      .innerImage {
+        border: 6px solid #606060;
+        border-radius: 20px;
+
+        @media (max-width: $pc) {
+          border: 5px solid #606060;
+        }
+        @media (max-width: $tablet) {
+          border: 4px solid #606060;
+        }
+        @media (max-width: $mobile) {
+          border: 3px solid #606060;
+        }
+        @media (max-width: $mobileSmall) {
+          border: 2px solid #606060;
+        }
+      }
+
+      &__title {
+        display: block;
+        margin-top: 40px;
+
+        @media (max-width: $pc) {
+          margin-top: 30px;
+        }
+        @media (max-width: $tablet) {
+          margin-top: 25px;
+        }
+        @media (max-width: $mobile) {
+          margin-top: 20px;
+        }
       }
     }
   }
