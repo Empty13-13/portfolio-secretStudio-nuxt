@@ -1476,6 +1476,45 @@
           </div>
         </template>
       </TheInfoBlock>
+      <TheInfoBlock>
+        <template #title>17 / The Result</template>
+        <template #default>
+          <div class="result mainBlockFlex">
+            <div class="top-result">
+              <h3 class="top-result__title mainTitle fz82 prettyLinear">
+                Начали с идеи.<br />
+                Создали целую экосистему.
+              </h3>
+              <p class="top-result__description descriptionP prettyLinear">
+                Bunker Online — результат полного цикла продуктового проектирования и разработки командой Jazz Code. Из
+                первоначальной идеи онлайн-игры была создана многопользовательская платформа с собственными игровыми
+                механиками, внутриигровой экономикой, пользовательским контентом, рейтинговой системой и инструментами
+                управления продуктом.
+              </p>
+            </div>
+            <div class="info-result">
+              <hr class="hr" />
+              <div class="info-result__column _left">
+                <p class="info-result__title _1">1 000 000+</p>
+                <p class="info-result__description _1">Зарегистрированных игроков</p>
+              </div>
+              <div class="info-result__column _right">
+                <hr class="hr" />
+                <p class="info-result__title _2">300 000+</p>
+                <p class="info-result__description _2">Сыгранных игр</p>
+              </div>
+            </div>
+            <div class="link-result">
+              <hr class="hr" />
+              <a href="https://bunker-online.com" class="link-result__mainLink"> Посмотреть проект ↗ </a>
+              <div class="link-result__row">
+                <a href="https://bunker-online.com" class="link-result__link">bunker-online.com</a>
+                <div class="link-result__ourName numeric">JAZZ CODE / BUNKER ONLINE</div>
+              </div>
+            </div>
+          </div>
+        </template>
+      </TheInfoBlock>
     </div>
   </NuxtLayout>
 </template>
@@ -3681,6 +3720,199 @@
             padding-left: 85px;
             padding-right: 85px;
           }
+        }
+      }
+    }
+  }
+
+  .result {
+    .top-result {
+      &__title {
+      }
+
+      &__description {
+      }
+    }
+
+    .info-result {
+      display: grid;
+      grid-template-columns: 1.7fr 1fr;
+      position: relative;
+      padding: 40px 0;
+
+      @media (max-width: $pc) {
+        padding: 30px 0;
+      }
+      @media (max-width: $tablet) {
+        grid-template-columns: 1.45fr 1fr;
+        padding: 25px 0;
+      }
+      @media (max-width: $mobile) {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 20px 0;
+      }
+      @media (max-width: $mobile) {
+        padding: 15px 0;
+      }
+
+      & > hr {
+        position: absolute;
+        left: 0;
+        top: 0;
+        margin: 0;
+      }
+
+      &__column {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 11px;
+
+        &._right {
+          position: relative;
+          padding-left: 45px;
+
+          @media (max-width: $tablet) {
+            padding-left: 0;
+          }
+          @media (max-width: $mobile) {
+            padding-top: 15px;
+          }
+
+          hr {
+            position: absolute;
+            left: 0;
+            width: 1px;
+            height: 100%;
+            margin: 0;
+
+            @media (max-width: $tablet) {
+              display: none;
+            }
+            @media (max-width: $mobile) {
+              display: block;
+              top: 0;
+              width: 100%;
+              height: 1px;
+            }
+          }
+        }
+      }
+
+      &__title {
+        &._1 {
+          font-weight: 600;
+          font-size: 150px;
+          line-height: 106%;
+          letter-spacing: -0.04em;
+
+          @media (max-width: $pc) {
+            font-size: 100px;
+          }
+          @media (max-width: $tablet) {
+            font-size: 72px;
+          }
+          @media (max-width: $mobile) {
+            font-size: 60px;
+          }
+        }
+        &._2 {
+          font-weight: 600;
+          font-size: 88px;
+          line-height: 106%;
+          letter-spacing: -0.04em;
+
+          @media (max-width: $pc) {
+            font-size: 70px;
+          }
+          @media (max-width: $tablet) {
+            font-size: 62px;
+          }
+          @media (max-width: $mobile) {
+            font-size: 46px;
+          }
+        }
+      }
+
+      &__description {
+        font-size: 29px;
+        line-height: 141%;
+        color: #cdcdcd;
+
+        @media (max-width: $pc) {
+          font-size: 23px;
+        }
+        @media (max-width: $tablet) {
+          font-size: 17px;
+        }
+        @media (max-width: $mobile) {
+          font-size: 16px;
+        }
+      }
+    }
+
+    .link-result {
+      &__mainLink {
+        font-weight: 600;
+        font-size: 48px;
+        line-height: 106%;
+        letter-spacing: -0.04em;
+
+        @media (max-width: $pc) {
+          font-size: 42px;
+        }
+        @media (max-width: $tablet) {
+          font-size: 32px;
+        }
+        @media (max-width: $mobile) {
+          font-size: 26px;
+        }
+      }
+
+      &__row {
+        margin-top: 20px;
+        display: flex;
+        justify-content: space-between;
+        gap: 15px;
+
+        @media (max-width: $tablet) {
+          flex-direction: column;
+          margin-top: 15px;
+        }
+        @media (max-width: $mobile) {
+          gap: 5px;
+        }
+      }
+
+      &__link {
+        font-size: 20px;
+        line-height: 1.5;
+        color: #ababab;
+
+        @media (max-width: $pc) {
+          font-size: 19px;
+        }
+        @media (max-width: $tablet) {
+          font-size: 18px;
+        }
+        @media (max-width: $mobile) {
+          font-size: 16px;
+        }
+      }
+
+      &__ourName {
+        font-size: 14px;
+        line-height: 1.5;
+        text-align: right;
+        color: #9b9b9b;
+
+        @media (max-width: $tablet) {
+          font-size: 13px;
+          text-align: left;
+        }
+        @media (max-width: $mobile) {
+          font-size: 12px;
         }
       }
     }
